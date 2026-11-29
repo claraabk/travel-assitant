@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-11-29T00:20:00Z",
+  "ultima_checagem": "2026-11-29T06:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -37,7 +37,8 @@
       "motivo_sem_push": "25% < limiar 60%; nao e desconto de compra direta. So dashboard.",
       "acao_sugerida": "Conferir elegibilidade e cadastro na campanha antes de 29/11. Nada transferido — so com 'Transfere' explicito da Clara.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue ate 29/11 (23h59), <60%, sem push. Inter nao confirmado como participante.",
-      "reconfirmacao_28_11_12h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29). Sem extensao/aumento; <60% -> sem push. Inter Loop nao confirmado na lista."
+      "reconfirmacao_28_11_12h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29). Sem extensao/aumento; <60% -> sem push. Inter Loop nao confirmado na lista.",
+      "reconfirmacao_29_11_06h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29/11, hoje). Ultimo dia; <60% -> sem push. Mover para expiradas no proximo ciclo apos 29/11."
     }
   ],
   "expiradas": [
@@ -363,7 +364,7 @@
     "passageirodeprimeira": "compra direta: edicao 'ate 65% Itau / 62% geral, milheiro R$24,50/R$26,60, ate 200k milhas' valida ate sexta (02/10) - ja notificada, expira hoje; transferencia: Livelo/Esfera/Nubank 25-35%, nada >=60%/<=48h",
     "alerta_enviado": false
   },
-  "ultima_checagem_bonus_transferencia": "2026-11-28T18:20:00Z",
+  "ultima_checagem_bonus_transferencia": "2026-11-29T06:20:00Z",
   "checagem_20261003_06h": {
     "fonte": "WebSearch passageirodeprimeira.com (transferencia + compra direta); Inter Loop/Prime sem rota LATAM Pass",
     "resultado": "Compra direta: campanha anterior encerrada 02/10, ja notificada. Transferencia: Nubank 25% ate 04/10 (<60%). Nenhum gatilho de alerta."
@@ -675,5 +676,6 @@
   "nota_dashboard_28_11_12h15": "Dashboard 12:15Z: sem promocao nova; 0 expirada(s) movida(s). Ativas: cartoes 25% (ate 29/11), Modo LATAM Pass Nubank (permanente). Sem desconto de compra direta -> sem push.",
   "nota_monitor_28_11_12h20": "WebSearch passageirodeprimeira.com (transferencia + compra direta + Inter Loop): nenhuma nova promocao relevante. Compra direta: nenhuma campanha ativa (ultima 63%/66% encerrou 20/11). Livelo 27% LATAM Friday encerrou 24/11. Black Friday ALL Accor (+15-25%) e transferencia DE LATAM Pass para Accor — nao se aplica. Cartao LATAM Pass Itau (100k milhas bonus ate 29/11) nao e compra/transferencia. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push.",
   "nota_monitor_28_11_18h20": "Monitor 18:20Z: latampass.latam.com/pt_br/ofertas ENOTFOUND (EGRESS_BLOCKED); Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta ate 66% encerrou 20/11; Livelo 27% encerrou 24/11; Inter Loop 25% (so Inter Win) encerrou 20/11. Ativas inalteradas: cartoes 25% (ate 29/11, <60%), Modo LATAM Pass Nubank. Nenhum gatilho de push.",
-  "nota_monitor_29_11_00h20": "Monitor 00:20Z: latampass.latam.com/pt_br/ofertas ENOTFOUND (EGRESS_BLOCKED); Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta ate 66% encerrada (20/11); Livelo 27% encerrou 24/11; Inter Loop 25% encerrou 20/11. Ativas inalteradas: cartoes 25% (valido ate hoje 29/11, <60%), Modo LATAM Pass Nubank. Nenhum gatilho de push."
+  "nota_monitor_29_11_00h20": "Monitor 00:20Z: latampass.latam.com/pt_br/ofertas ENOTFOUND (EGRESS_BLOCKED); Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta ate 66% encerrada (20/11); Livelo 27% encerrou 24/11; Inter Loop 25% encerrou 20/11. Ativas inalteradas: cartoes 25% (valido ate hoje 29/11, <60%), Modo LATAM Pass Nubank. Nenhum gatilho de push.",
+  "nota_monitor_29_11_06h20": "Monitor 06:20Z: latampass.latam.com/ofertas EGRESS_BLOCKED. WebSearch passageirodeprimeira.com (3 queries): transferencia — cartoes 25% ate hoje 29/11 (<60%), Livelo 27% encerrou 24/11, Inter Loop 25% (Win) encerrou 20/11; compra direta — ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Nenhum gatilho; sem push."
 }
