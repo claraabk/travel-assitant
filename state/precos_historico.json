@@ -31,29 +31,29 @@
   "melhor_combinacao_geral": {
     "id": "LIM-CUZ",
     "variante": "LIM-CUZ_2d",
-    "preco_total_brl": 8375,
+    "preco_total_brl": 8360,
     "passageiros": 2,
     "dias_cusco": 6,
     "dias_lima": 2,
-    "data_checagem": "2026-11-30T00:20:00Z",
+    "data_checagem": "2026-11-30T06:20:00Z",
     "segunda": "LIM-CUZ_3d",
     "diferenca_segunda_brl": 2,
     "ranking_ciclo": [
       {
         "variante": "LIM-CUZ_2d",
-        "preco_total_brl": 8375
+        "preco_total_brl": 8360
       },
       {
         "variante": "LIM-CUZ_3d",
-        "preco_total_brl": 8377
+        "preco_total_brl": 8362
       },
       {
         "variante": "CUZ-LIM_2d",
-        "preco_total_brl": 8388
+        "preco_total_brl": 8401
       },
       {
         "variante": "CUZ-LIM_3d",
-        "preco_total_brl": 8417
+        "preco_total_brl": 8404
       }
     ],
     "minima_historica_2pax": {
@@ -70,11 +70,11 @@
       "nota": "Push enviado: nova minima historica 7860 (antes 7941), -20.67% vs media anterior. | Monitor 06:20Z: nova minima 7833 (-R$27), mesma oportunidade de queda ja notificada -> sem novo push."
     },
     "anterior": {
-      "variante": "CUZ-LIM_3d",
-      "preco_total_brl": 8222,
-      "data_checagem": "2026-11-29T18:20:00Z"
+      "variante": "LIM-CUZ_2d",
+      "preco_total_brl": 8375,
+      "data_checagem": "2026-11-30T00:20:00Z"
     },
-    "nota": "Monitor 30/11 00:20Z: lider LIM-CUZ_2d 8375 (2a LIM-CUZ_3d +2). CUZ-LIM_3d subiu (LIM-REC 19/06 3749->3944). Sem queda >=15% vs media; sem push.",
+    "nota": "Monitor 30/11 06:20Z: lider LIM-CUZ_2d 8360 (2a LIM-CUZ_3d +2). Ida REC-LIM 2908->2892, REC-CUZ 3738->3722; volta CUZ-REC 18/06 4649->4650. Sem queda >=15% vs media; sem push.",
     "nota_monitor_28_11_12h20": "Monitor 12:20Z: melhor desta checagem LIM-CUZ_3d 8121 (2a CUZ-LIM_3d +120). Confirma lider do Dashboard 12:15Z (LIM-CUZ_3d 8121). Nenhuma variante >=15% abaixo da media; queda ja notificada as 00:20 -> sem push."
   },
   "checagens": {
@@ -38209,6 +38209,213 @@
         ],
         "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho neste checkin (detalhe_voo atualizado). fli nao chamado.",
         "nota": "Monitor 30/11 00:20Z: LIM-CUZ_3d 8377."
+      },
+      {
+        "data_checagem": "2026-11-30T06:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 2,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-12",
+        "volta": "2027-06-18",
+        "trechos_brl": {
+          "ida": 2892,
+          "domestico": 818,
+          "volta": 4650
+        },
+        "preco_total_brl": 8360,
+        "media_movel_30_checagens": 9062.2,
+        "variacao_pct_vs_media": -7.75,
+        "variacao_pct_vs_media_anterior": -8.35,
+        "variacao_vs_checagem_anterior_brl": -15,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/ry4t9r8nfj",
+          "domestico": "https://kiwi.com/u/sj9vcmhp5d",
+          "volta": "https://kiwi.com/u/t7fqzsrfu9"
+        },
+        "detalhe_voo": {
+          "ida": [
+            {
+              "voo": "LA3615",
+              "origem": "REC",
+              "destino": "CGH",
+              "partida": "2027-06-10T17:50",
+              "chegada": "2027-06-10T21:20",
+              "aeronave": null
+            },
+            {
+              "voo": "LA2419",
+              "origem": "GRU",
+              "destino": "LIM",
+              "partida": "2027-06-11T06:30",
+              "chegada": "2027-06-11T09:50",
+              "aeronave": null
+            }
+          ],
+          "domestico": [
+            {
+              "voo": "LA2276",
+              "origem": "LIM",
+              "destino": "CUZ",
+              "partida": "2027-06-12T16:35",
+              "chegada": "2027-06-12T17:55",
+              "aeronave": null
+            }
+          ],
+          "volta": [
+            {
+              "voo": "LA2293",
+              "origem": "CUZ",
+              "destino": "LIM",
+              "partida": "2027-06-18T08:40",
+              "chegada": "2027-06-18T10:15",
+              "aeronave": null
+            },
+            {
+              "voo": "LA8099",
+              "origem": "LIM",
+              "destino": "GRU",
+              "partida": "2027-06-18T13:05",
+              "chegada": "2027-06-18T20:05",
+              "aeronave": null
+            },
+            {
+              "voo": "LA4725",
+              "origem": "GRU",
+              "destino": "REC",
+              "partida": "2027-06-18T22:45",
+              "chegada": "2027-06-19T01:40",
+              "aeronave": null
+            }
+          ],
+          "paradas_ida": 1,
+          "paradas_domestico": 0,
+          "paradas_volta": 2
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "alertas_conexao": [
+          {
+            "trecho": "ida",
+            "aeroporto": "CGH→GRU",
+            "duracao_min": 550,
+            "tipo": "conexao_longa",
+            "limite": 300
+          }
+        ],
+        "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho neste checkin (detalhe_voo atualizado). fli nao chamado.",
+        "nota": "Monitor 30/11 06:20Z: LIM-CUZ_2d 8360."
+      },
+      {
+        "data_checagem": "2026-11-30T06:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 3,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-13",
+        "volta": "2027-06-19",
+        "trechos_brl": {
+          "ida": 2892,
+          "domestico": 818,
+          "volta": 4652
+        },
+        "preco_total_brl": 8362,
+        "media_movel_30_checagens": 8822.2,
+        "variacao_pct_vs_media": -5.22,
+        "variacao_pct_vs_media_anterior": -5.83,
+        "variacao_vs_checagem_anterior_brl": -15,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/ry4t9r8nfj",
+          "domestico": "https://kiwi.com/u/t6d97q2k2r",
+          "volta": "https://kiwi.com/u/mq394pr2tv"
+        },
+        "detalhe_voo": {
+          "ida": [
+            {
+              "voo": "LA3615",
+              "origem": "REC",
+              "destino": "CGH",
+              "partida": "2027-06-10T17:50",
+              "chegada": "2027-06-10T21:20",
+              "aeronave": null
+            },
+            {
+              "voo": "LA2419",
+              "origem": "GRU",
+              "destino": "LIM",
+              "partida": "2027-06-11T06:30",
+              "chegada": "2027-06-11T09:50",
+              "aeronave": null
+            }
+          ],
+          "domestico": [
+            {
+              "voo": "LA2276",
+              "origem": "LIM",
+              "destino": "CUZ",
+              "partida": "2027-06-13T16:35",
+              "chegada": "2027-06-13T17:55",
+              "aeronave": null
+            }
+          ],
+          "volta": [
+            {
+              "voo": "LA2167",
+              "origem": "CUZ",
+              "destino": "LIM",
+              "partida": "2027-06-19T05:00",
+              "chegada": "2027-06-19T06:35",
+              "aeronave": null
+            },
+            {
+              "voo": "LA2414",
+              "origem": "LIM",
+              "destino": "GIG",
+              "partida": "2027-06-19T09:25",
+              "chegada": "2027-06-19T16:40",
+              "aeronave": null
+            },
+            {
+              "voo": "LA3731",
+              "origem": "GIG",
+              "destino": "BSB",
+              "partida": "2027-06-19T18:30",
+              "chegada": "2027-06-19T20:20",
+              "aeronave": null
+            },
+            {
+              "voo": "LA3496",
+              "origem": "BSB",
+              "destino": "REC",
+              "partida": "2027-06-19T20:55",
+              "chegada": "2027-06-19T23:25",
+              "aeronave": null
+            }
+          ],
+          "paradas_ida": 1,
+          "paradas_domestico": 0,
+          "paradas_volta": 3
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "alertas_conexao": [
+          {
+            "trecho": "ida",
+            "aeroporto": "CGH→GRU",
+            "duracao_min": 550,
+            "tipo": "conexao_longa",
+            "limite": 300
+          },
+          {
+            "trecho": "volta",
+            "aeroporto": "BSB",
+            "duracao_min": 35,
+            "tipo": "conexao_curta",
+            "limite": 90
+          }
+        ],
+        "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho neste checkin (detalhe_voo atualizado). fli nao chamado.",
+        "nota": "Monitor 30/11 06:20Z: LIM-CUZ_3d 8362."
       }
     ],
     "CUZ-LIM": [
@@ -76802,10 +77009,225 @@
         ],
         "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho neste checkin (detalhe_voo atualizado). fli nao chamado.",
         "nota": "Monitor 30/11 00:20Z: CUZ-LIM_3d 8417."
+      },
+      {
+        "data_checagem": "2026-11-30T06:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 2,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-16",
+        "volta": "2027-06-18",
+        "trechos_brl": {
+          "ida": 3722,
+          "domestico": 735,
+          "volta": 3944
+        },
+        "preco_total_brl": 8401,
+        "media_movel_30_checagens": 9131.8,
+        "variacao_pct_vs_media": -8.0,
+        "variacao_pct_vs_media_anterior": -8.58,
+        "variacao_vs_checagem_anterior_brl": 13,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/5p8unkdusu",
+          "domestico": "https://kiwi.com/u/gcxphx62ry",
+          "volta": "https://kiwi.com/u/5bnfm43sgv"
+        },
+        "detalhe_voo": {
+          "ida": [
+            {
+              "voo": "LA3615",
+              "origem": "REC",
+              "destino": "CGH",
+              "partida": "2027-06-10T17:50",
+              "chegada": "2027-06-10T21:20",
+              "aeronave": null
+            },
+            {
+              "voo": "LA2419",
+              "origem": "GRU",
+              "destino": "LIM",
+              "partida": "2027-06-11T06:30",
+              "chegada": "2027-06-11T09:50",
+              "aeronave": null
+            },
+            {
+              "voo": "LA2120",
+              "origem": "LIM",
+              "destino": "CUZ",
+              "partida": "2027-06-11T12:45",
+              "chegada": "2027-06-11T14:10",
+              "aeronave": null
+            }
+          ],
+          "domestico": [
+            {
+              "voo": "LA2078",
+              "origem": "CUZ",
+              "destino": "LIM",
+              "partida": "2027-06-16T14:50",
+              "chegada": "2027-06-16T16:25",
+              "aeronave": null
+            }
+          ],
+          "volta": [
+            {
+              "voo": "LA8005",
+              "origem": "LIM",
+              "destino": "GRU",
+              "partida": "2027-06-18T09:15",
+              "chegada": "2027-06-18T16:25",
+              "aeronave": null
+            },
+            {
+              "voo": "LA4672",
+              "origem": "GRU",
+              "destino": "BSB",
+              "partida": "2027-06-18T18:10",
+              "chegada": "2027-06-18T19:55",
+              "aeronave": null
+            },
+            {
+              "voo": "LA3496",
+              "origem": "BSB",
+              "destino": "REC",
+              "partida": "2027-06-18T20:55",
+              "chegada": "2027-06-18T23:25",
+              "aeronave": null
+            }
+          ],
+          "paradas_ida": 2,
+          "paradas_domestico": 0,
+          "paradas_volta": 2
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "alertas_conexao": [
+          {
+            "trecho": "ida",
+            "aeroporto": "CGH→GRU",
+            "duracao_min": 550,
+            "tipo": "conexao_longa",
+            "limite": 300
+          }
+        ],
+        "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho neste checkin (detalhe_voo atualizado). fli nao chamado.",
+        "nota": "Monitor 30/11 06:20Z: CUZ-LIM_2d 8401."
+      },
+      {
+        "data_checagem": "2026-11-30T06:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 3,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-16",
+        "volta": "2027-06-19",
+        "trechos_brl": {
+          "ida": 3722,
+          "domestico": 735,
+          "volta": 3947
+        },
+        "preco_total_brl": 8404,
+        "media_movel_30_checagens": 8910.4,
+        "variacao_pct_vs_media": -5.68,
+        "variacao_pct_vs_media_anterior": -6.26,
+        "variacao_vs_checagem_anterior_brl": -13,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/5p8unkdusu",
+          "domestico": "https://kiwi.com/u/gcxphx62ry",
+          "volta": "https://kiwi.com/u/5d3ucdxh44"
+        },
+        "detalhe_voo": {
+          "ida": [
+            {
+              "voo": "LA3615",
+              "origem": "REC",
+              "destino": "CGH",
+              "partida": "2027-06-10T17:50",
+              "chegada": "2027-06-10T21:20",
+              "aeronave": null
+            },
+            {
+              "voo": "LA2419",
+              "origem": "GRU",
+              "destino": "LIM",
+              "partida": "2027-06-11T06:30",
+              "chegada": "2027-06-11T09:50",
+              "aeronave": null
+            },
+            {
+              "voo": "LA2120",
+              "origem": "LIM",
+              "destino": "CUZ",
+              "partida": "2027-06-11T12:45",
+              "chegada": "2027-06-11T14:10",
+              "aeronave": null
+            }
+          ],
+          "domestico": [
+            {
+              "voo": "LA2078",
+              "origem": "CUZ",
+              "destino": "LIM",
+              "partida": "2027-06-16T14:50",
+              "chegada": "2027-06-16T16:25",
+              "aeronave": null
+            }
+          ],
+          "volta": [
+            {
+              "voo": "LA2414",
+              "origem": "LIM",
+              "destino": "GIG",
+              "partida": "2027-06-19T09:25",
+              "chegada": "2027-06-19T16:40",
+              "aeronave": null
+            },
+            {
+              "voo": "LA3731",
+              "origem": "GIG",
+              "destino": "BSB",
+              "partida": "2027-06-19T18:30",
+              "chegada": "2027-06-19T20:20",
+              "aeronave": null
+            },
+            {
+              "voo": "LA3496",
+              "origem": "BSB",
+              "destino": "REC",
+              "partida": "2027-06-19T20:55",
+              "chegada": "2027-06-19T23:25",
+              "aeronave": null
+            }
+          ],
+          "paradas_ida": 2,
+          "paradas_domestico": 0,
+          "paradas_volta": 2
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "alertas_conexao": [
+          {
+            "trecho": "ida",
+            "aeroporto": "CGH→GRU",
+            "duracao_min": 550,
+            "tipo": "conexao_longa",
+            "limite": 300
+          },
+          {
+            "trecho": "volta",
+            "aeroporto": "BSB",
+            "duracao_min": 35,
+            "tipo": "conexao_curta",
+            "limite": 90
+          }
+        ],
+        "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho neste checkin (detalhe_voo atualizado). fli nao chamado.",
+        "nota": "Monitor 30/11 06:20Z: CUZ-LIM_3d 8404."
       }
     ]
   },
-  "ultima_checagem": "2026-11-30T00:20:00Z",
+  "ultima_checagem": "2026-11-30T06:20:00Z",
   "ultima_tentativa_parcial": "2026-11-04T00:19:36Z",
   "ultima_tentativa_parcial_data": "2026-11-04T00:19:36Z",
   "ultima_tentativa_parcial_nota": "Monitor leve 04/11: fli 0 resultados; Kiwi LA 2 pax: {\"LIM-CUZ_2d\": 9366, \"LIM-CUZ_3d\": 9228, \"CUZ-LIM_2d\": 9218, \"CUZ-LIM_3d\": 9193}. Sem queda >=15%. melhor_combinacao_geral mantida (ref fli 24/10).",
@@ -76897,5 +77319,6 @@
   "nota_dashboard_29_11_12h15": "Dashboard 29/11 12:15Z: lider CUZ-LIM_3d 8224 (2a LIM-CUZ_3d +57). Sem queda >=15% vs media; sem push. fli nao usado (0 voos LA REC-LIM nos ultimos ciclos); Kiwi para todos os trechos.",
   "nota_monitor_29_11_12h20": "Monitor 12:20Z: CUZ-LIM_3d 8224 (-9.7%), LIM-CUZ_3d 8281 (-8.12%), LIM-CUZ_2d 8371 (-9.59%), CUZ-LIM_2d 8419 (-9.78%). Legs: REC-LIM 2908, REC-CUZ 3740, LIM-CUZ 813(12)/817(13), CUZ-LIM 735, CUZ-REC 4650(18)/4556(19), LIM-REC 3944(18)/3749(19). Identico ao Dashboard 12:15Z. LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas.",
   "nota_monitor_29_11_18h20": "Monitor 18:20Z: CUZ-LIM_3d 8222 (-8.98%), LIM-CUZ_2d 8376 (-8.86%), LIM-CUZ_3d 8379 (-6.34%), CUZ-LIM_2d 8417 (-9.11%). Legs: REC-LIM 2908, REC-CUZ 3738, LIM-CUZ 818(12)/817(13), CUZ-LIM 735, CUZ-REC 4650(18)/4654(19, era 4556), LIM-REC 3944(18)/3749(19). LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas.",
-  "nota_monitor_30_11_00h20": "Monitor 00:20Z: LIM-CUZ_2d 8375 (-8.87% vs media ant., -1); LIM-CUZ_3d 8377 (-6.36% vs media ant., -2); CUZ-LIM_2d 8388 (-9.42% vs media ant., -29); CUZ-LIM_3d 8417 (-6.82% vs media ant., +195). Legs: REC-LIM 2908, REC-CUZ 3738, LIM-CUZ 818(12)/817(13), CUZ-LIM 735, CUZ-REC 4649(18)/4652(19), LIM-REC 3915(18)/3944(19, era 3749). LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas."
+  "nota_monitor_30_11_00h20": "Monitor 00:20Z: LIM-CUZ_2d 8375 (-8.87% vs media ant., -1); LIM-CUZ_3d 8377 (-6.36% vs media ant., -2); CUZ-LIM_2d 8388 (-9.42% vs media ant., -29); CUZ-LIM_3d 8417 (-6.82% vs media ant., +195). Legs: REC-LIM 2908, REC-CUZ 3738, LIM-CUZ 818(12)/817(13), CUZ-LIM 735, CUZ-REC 4649(18)/4652(19), LIM-REC 3915(18)/3944(19, era 3749). LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas.",
+  "nota_monitor_30_11_06h20": "Monitor 06:20Z: LIM-CUZ_2d 8360 (-8.35% vs media ant., -15); LIM-CUZ_3d 8362 (-5.83% vs media ant., -15); CUZ-LIM_2d 8401 (-8.58% vs media ant., +13); CUZ-LIM_3d 8404 (-6.26% vs media ant., -13). Legs: REC-LIM 2892, REC-CUZ 3722, LIM-CUZ 818(12/13), CUZ-LIM 735, CUZ-REC 4650(18)/4652(19), LIM-REC 3944(18)/3947(19). LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas."
 }
