@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-11-30T06:20:00Z",
+  "ultima_checagem": "2026-11-30T12:15:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,6 +17,24 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta."
+    },
+    {
+      "id": "missao-latam-pass-transferencias-bancarias-dez2026",
+      "tipo": "missao_bonus_fixo",
+      "descricao": "Missao LATAM Pass: +1.500 milhas ao acumular >=15.000 milhas via transferencias bancarias (bancos podem ser somados) em ate 30 dias apos ativar a missao no app (secao Missoes). Ativacao ate 18/12/2026; so contam transferencias feitas depois de ativar. Pessoal por CPF.",
+      "bonus_milhas": 1500,
+      "minimo_milhas_transferidas": 15000,
+      "e_permanente": false,
+      "valido_ate": "2026-12-18",
+      "fontes": [
+        "https://passageirodeprimeira.com/missao-latam-pass-ganhe-1-500-milhas-extras-realizar-transferencias-bancarias/"
+      ],
+      "confianca": "media — blog de terceiros (passageirodeprimeira.com); pagina oficial LATAM Pass inacessivel (ENOTFOUND).",
+      "aplicabilidade": "Clara tem 7.667 pts Ultravioleta (< 15.000) — so atinge a meta somando outro saldo bancario; Pedro (Inter) sem rota confirmada para LATAM Pass.",
+      "detectada_em": "2026-11-30T12:15:00Z",
+      "ja_notificada": false,
+      "motivo_sem_push": "Bonus fixo pequeno, nao e bonus >=60% nem desconto de compra direta. Fica so no dashboard.",
+      "acao_sugerida": "So vale se for transferir >=15k no periodo. Nada transferido — so com 'Transfere' explicito."
     }
   ],
   "expiradas": [
@@ -683,5 +701,6 @@
   "nota_monitor_29_11_12h20": "Monitor 12:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 2 queries: transferencia Livelo/Esfera/Nubank/Inter + compra direta): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Ativas: cartoes 25% (ultimo dia hoje 29/11, <60% -> sem push), Modo LATAM Pass Nubank. Movidas p/ expiradas: 0 (cartoes 25% expira ao fim de 29/11; mover no proximo ciclo).",
   "nota_monitor_29_11_18h20": "Monitor 18:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Ativas: cartoes 25% (ultimo dia hoje 29/11 ate 23:59, <60% -> sem push), Modo LATAM Pass Nubank. Inter Loop 25% encerrou 20/11. Movidas p/ expiradas: 0 (cartoes 25% vence ao fim de 29/11; mover no proximo ciclo).",
   "nota_monitor_30_11_00h20": "Monitor 00:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Livelo 27% encerrou 24/11; Inter Loop 25% encerrou 20/11. Movidas p/ expiradas: ['latam-pass-cartoes-25pct-nov2026']. Ativas: so Modo LATAM Pass Nubank (permanente). Sem gatilho de push.",
-  "nota_monitor_30_11_06h20": "Monitor 06:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Livelo 27% encerrou 24/11; Inter Loop 25% encerrou 20/11 (ja em expiradas). Nenhum gatilho; sem push."
+  "nota_monitor_30_11_06h20": "Monitor 06:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Livelo 27% encerrou 24/11; Inter Loop 25% encerrou 20/11 (ja em expiradas). Nenhum gatilho; sem push.",
+  "nota_dashboard_30_11_12h15": "Dashboard 12:15Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (3 queries obrigatorias): compra direta sem campanha ativa (ultima 63%/66% encerrou 20/11); Livelo 27% encerrou 24/11; Inter Loop 25% encerrou 20/11; cartoes 25% encerrou 29/11. NOVO: Missao LATAM Pass +1.500 milhas (>=15k via transferencias bancarias, ativar ate 18/12) — registrada em ativas, sem push (nao atinge gatilho)."
 }
