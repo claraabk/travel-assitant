@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-11-29T18:20:00Z",
+  "ultima_checagem": "2026-11-30T00:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,28 +17,6 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta."
-    },
-    {
-      "id": "latam-pass-cartoes-25pct-nov2026",
-      "tipo": "bonus_transferencia",
-      "programa_origem": "cartoes de credito de bancos participantes (lista nao confirmada; Nubank/Inter nao confirmados)",
-      "descricao": "LATAM Pass: 25% de bonus nas transferencias de pontos dos cartoes de credito + 1.000 milhas extras na 1a transferencia. Exige cadastro previo na campanha. Transferencias ate 23h59 de 29/11. Teto 300.000 milhas bonus por CPF; credito em ate 30 dias apos o fim.",
-      "bonus_pct": 25,
-      "e_permanente": false,
-      "valido_ate": "2026-11-29",
-      "fontes": [
-        "https://passageirodeprimeira.com/latam-pass-oferece-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-de-credito-4/"
-      ],
-      "confianca": "media — blog de terceiros (passageirodeprimeira.com); pagina oficial LATAM Pass inacessivel (ENOTFOUND).",
-      "elegibilidade": "incerta — checar na pagina da campanha (logada) se Nubank Ultravioleta (Clara, 7.667 pts) e Inter Loop (Pedro, 11.900 pts) estao entre os bancos participantes.",
-      "impacto_estimado": "Clara: 7.667 pts x 1,25 = 9.583 + 1.000 (1a transf.) = ~10.583 milhas vs 7.667 a 1:1. Nao usado no calculo conservador (bonus nao confirmado para Nubank).",
-      "detectada_em": "2026-11-27T12:15:00Z",
-      "ja_notificada": false,
-      "motivo_sem_push": "25% < limiar 60%; nao e desconto de compra direta. So dashboard.",
-      "acao_sugerida": "Conferir elegibilidade e cadastro na campanha antes de 29/11. Nada transferido — so com 'Transfere' explicito da Clara.",
-      "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue ate 29/11 (23h59), <60%, sem push. Inter nao confirmado como participante.",
-      "reconfirmacao_28_11_12h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29). Sem extensao/aumento; <60% -> sem push. Inter Loop nao confirmado na lista.",
-      "reconfirmacao_29_11_06h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29/11, hoje). Ultimo dia; <60% -> sem push. Mover para expiradas no proximo ciclo apos 29/11."
     }
   ],
   "expiradas": [
@@ -350,6 +328,29 @@
       "acao_sugerida": "Se houver saldo Premmia, CPM ~R$24 é o mais baixo visto (abaixo dos R$25,90 da compra 63% de nov). Nada transferido — só com 'Transfere' explícito da Clara.",
       "ultima_reconfirmacao": "Dashboard 27/11 12h15: ultimo dia (valido_ate 2026-11-27); ja notificada. Mover para expiradas no primeiro ciclo de 28/11.",
       "movida_para_expiradas_em": "2026-11-28T00:20:00Z"
+    },
+    {
+      "id": "latam-pass-cartoes-25pct-nov2026",
+      "tipo": "bonus_transferencia",
+      "programa_origem": "cartoes de credito de bancos participantes (lista nao confirmada; Nubank/Inter nao confirmados)",
+      "descricao": "LATAM Pass: 25% de bonus nas transferencias de pontos dos cartoes de credito + 1.000 milhas extras na 1a transferencia. Exige cadastro previo na campanha. Transferencias ate 23h59 de 29/11. Teto 300.000 milhas bonus por CPF; credito em ate 30 dias apos o fim.",
+      "bonus_pct": 25,
+      "e_permanente": false,
+      "valido_ate": "2026-11-29",
+      "fontes": [
+        "https://passageirodeprimeira.com/latam-pass-oferece-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-de-credito-4/"
+      ],
+      "confianca": "media — blog de terceiros (passageirodeprimeira.com); pagina oficial LATAM Pass inacessivel (ENOTFOUND).",
+      "elegibilidade": "incerta — checar na pagina da campanha (logada) se Nubank Ultravioleta (Clara, 7.667 pts) e Inter Loop (Pedro, 11.900 pts) estao entre os bancos participantes.",
+      "impacto_estimado": "Clara: 7.667 pts x 1,25 = 9.583 + 1.000 (1a transf.) = ~10.583 milhas vs 7.667 a 1:1. Nao usado no calculo conservador (bonus nao confirmado para Nubank).",
+      "detectada_em": "2026-11-27T12:15:00Z",
+      "ja_notificada": false,
+      "motivo_sem_push": "25% < limiar 60%; nao e desconto de compra direta. So dashboard.",
+      "acao_sugerida": "Conferir elegibilidade e cadastro na campanha antes de 29/11. Nada transferido — so com 'Transfere' explicito da Clara.",
+      "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue ate 29/11 (23h59), <60%, sem push. Inter nao confirmado como participante.",
+      "reconfirmacao_28_11_12h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29). Sem extensao/aumento; <60% -> sem push. Inter Loop nao confirmado na lista.",
+      "reconfirmacao_29_11_06h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29/11, hoje). Ultimo dia; <60% -> sem push. Mover para expiradas no proximo ciclo apos 29/11.",
+      "movida_para_expiradas_em": "2026-11-30T00:20:00Z"
     }
   ],
   "checagem_20261001_21h": {
@@ -680,5 +681,6 @@
   "nota_monitor_29_11_06h20": "Monitor 06:20Z: latampass.latam.com/ofertas EGRESS_BLOCKED. WebSearch passageirodeprimeira.com (3 queries): transferencia — cartoes 25% ate hoje 29/11 (<60%), Livelo 27% encerrou 24/11, Inter Loop 25% (Win) encerrou 20/11; compra direta — ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Nenhum gatilho; sem push.",
   "nota_dashboard_29_11_12h15": "Dashboard 12:15Z: latampass.latam.com/ofertas EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Livelo 27% encerrou 24/11; Inter Loop 25% encerrou 20/11. Ativas: cartoes 25% (ultimo dia hoje 29/11 23h59, <60% -> sem push), Modo LATAM Pass Nubank. Movidas p/ expiradas neste ciclo: 0.",
   "nota_monitor_29_11_12h20": "Monitor 12:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 2 queries: transferencia Livelo/Esfera/Nubank/Inter + compra direta): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Ativas: cartoes 25% (ultimo dia hoje 29/11, <60% -> sem push), Modo LATAM Pass Nubank. Movidas p/ expiradas: 0 (cartoes 25% expira ao fim de 29/11; mover no proximo ciclo).",
-  "nota_monitor_29_11_18h20": "Monitor 18:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Ativas: cartoes 25% (ultimo dia hoje 29/11 ate 23:59, <60% -> sem push), Modo LATAM Pass Nubank. Inter Loop 25% encerrou 20/11. Movidas p/ expiradas: 0 (cartoes 25% vence ao fim de 29/11; mover no proximo ciclo)."
+  "nota_monitor_29_11_18h20": "Monitor 18:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Ativas: cartoes 25% (ultimo dia hoje 29/11 ate 23:59, <60% -> sem push), Modo LATAM Pass Nubank. Inter Loop 25% encerrou 20/11. Movidas p/ expiradas: 0 (cartoes 25% vence ao fim de 29/11; mover no proximo ciclo).",
+  "nota_monitor_30_11_00h20": "Monitor 00:20Z: latampass.latam.com/ofertas ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (63% geral/66% Itau) encerrou 20/11, nenhuma ativa. Livelo 27% encerrou 24/11; Inter Loop 25% encerrou 20/11. Movidas p/ expiradas: ['latam-pass-cartoes-25pct-nov2026']. Ativas: so Modo LATAM Pass Nubank (permanente). Sem gatilho de push."
 }
