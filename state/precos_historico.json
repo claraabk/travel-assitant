@@ -31,29 +31,29 @@
   "melhor_combinacao_geral": {
     "id": "CUZ-LIM",
     "variante": "CUZ-LIM_2d",
-    "preco_total_brl": 9246,
+    "preco_total_brl": 9250,
     "passageiros": 2,
     "dias_cusco": 6,
     "dias_lima": 2,
-    "data_checagem": "2026-12-03T00:20:00Z",
+    "data_checagem": "2026-12-03T06:20:00Z",
     "segunda": "LIM-CUZ_2d",
-    "diferenca_segunda_brl": 84,
+    "diferenca_segunda_brl": 82,
     "ranking_ciclo": [
       {
         "variante": "CUZ-LIM_2d",
-        "preco_total_brl": 9246
+        "preco_total_brl": 9250
       },
       {
         "variante": "LIM-CUZ_2d",
-        "preco_total_brl": 9330
+        "preco_total_brl": 9332
       },
       {
         "variante": "CUZ-LIM_3d",
-        "preco_total_brl": 9660
+        "preco_total_brl": 9662
       },
       {
         "variante": "LIM-CUZ_3d",
-        "preco_total_brl": 9744
+        "preco_total_brl": 9746
       }
     ],
     "minima_historica_2pax": {
@@ -70,11 +70,11 @@
       "nota": "Push enviado: nova minima historica 7860 (antes 7941), -20.67% vs media anterior. | Monitor 06:20Z: nova minima 7833 (-R$27), mesma oportunidade de queda ja notificada -> sem novo push."
     },
     "anterior": {
-      "variante": "LIM-CUZ_2d",
-      "preco_total_brl": 9272,
-      "data_checagem": "2026-12-02T18:20:00Z"
+      "variante": "CUZ-LIM_2d",
+      "preco_total_brl": 9246,
+      "data_checagem": "2026-12-03T00:20:00Z"
     },
-    "nota": "Monitor 03/12 00:20Z: lider mudou para CUZ-LIM_2d 9246 (antes LIM-CUZ_2d 9272); ida REC-CUZ caiu 4404->4162. Sem queda >=15% vs media; sem push."
+    "nota": "Monitor 03/12 06:20Z: lider CUZ-LIM_2d 9250 (antes CUZ-LIM_2d 9246). Sem queda >=15% vs media; sem push."
   },
   "checagens": {
     "LIM-LIM": [
@@ -41884,6 +41884,182 @@
         "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
         "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho; fli nao chamado.",
         "nota": "Monitor 03/12 00:20Z: LIM-CUZ_3d 9744 (+58 vs anterior)."
+      },
+      {
+        "data_checagem": "2026-12-03T06:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 2,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-12",
+        "volta": "2027-06-18",
+        "trechos_brl": {
+          "ida": 3881,
+          "domestico": 826,
+          "volta": 4625
+        },
+        "preco_total_brl": 9332,
+        "media_movel_30_checagens": 8533.3,
+        "variacao_pct_vs_media": 9.36,
+        "variacao_pct_vs_media_anterior": 9.56,
+        "variacao_vs_checagem_anterior_brl": 2,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/42fu46quzj",
+          "domestico": "https://kiwi.com/u/893wvqvmpq",
+          "volta": "https://kiwi.com/u/hgu82xh48v"
+        },
+        "detalhe_voo": {
+          "ida": [
+            {
+              "voo": "LA3977",
+              "origem": "REC",
+              "destino": "CGH",
+              "partida": "2027-06-10T05:45:00",
+              "chegada": "2027-06-10T09:15:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA8040",
+              "origem": "GRU",
+              "destino": "LIM",
+              "partida": "2027-06-10T19:15:00",
+              "chegada": "2027-06-10T22:25:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "domestico": [
+            {
+              "voo": "LA2166",
+              "origem": "LIM",
+              "destino": "CUZ",
+              "partida": "2027-06-12T23:40:00",
+              "chegada": "2027-06-13T01:00:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "volta": [
+            {
+              "voo": "LA2167",
+              "origem": "CUZ",
+              "destino": "LIM",
+              "partida": "2027-06-18T05:00:00",
+              "chegada": "2027-06-18T06:35:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA8005",
+              "origem": "LIM",
+              "destino": "GRU",
+              "partida": "2027-06-18T09:15:00",
+              "chegada": "2027-06-18T16:25:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA3260",
+              "origem": "CGH",
+              "destino": "REC",
+              "partida": "2027-06-18T22:15:00",
+              "chegada": "2027-06-19T01:20:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "paradas_ida": 1,
+          "paradas_domestico": 0,
+          "paradas_volta": 2,
+          "todas_operadas_por": "LATAM (LA)"
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho; fli nao chamado.",
+        "nota": "Monitor 03/12 06:20Z: LIM-CUZ_2d 9332 (+2 vs anterior)."
+      },
+      {
+        "data_checagem": "2026-12-03T06:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 3,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-13",
+        "volta": "2027-06-19",
+        "trechos_brl": {
+          "ida": 3881,
+          "domestico": 823,
+          "volta": 5042
+        },
+        "preco_total_brl": 9746,
+        "media_movel_30_checagens": 8615.9,
+        "variacao_pct_vs_media": 13.12,
+        "variacao_pct_vs_media_anterior": 13.65,
+        "variacao_vs_checagem_anterior_brl": 2,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/42fu46quzj",
+          "domestico": "https://kiwi.com/u/6fc4cx3y6x",
+          "volta": "https://kiwi.com/u/wswrrsruyu"
+        },
+        "detalhe_voo": {
+          "ida": [
+            {
+              "voo": "LA3977",
+              "origem": "REC",
+              "destino": "CGH",
+              "partida": "2027-06-10T05:45:00",
+              "chegada": "2027-06-10T09:15:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA8040",
+              "origem": "GRU",
+              "destino": "LIM",
+              "partida": "2027-06-10T19:15:00",
+              "chegada": "2027-06-10T22:25:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "domestico": [
+            {
+              "voo": "LA2276",
+              "origem": "LIM",
+              "destino": "CUZ",
+              "partida": "2027-06-13T16:35:00",
+              "chegada": "2027-06-13T17:55:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "volta": [
+            {
+              "voo": "LA2167",
+              "origem": "CUZ",
+              "destino": "LIM",
+              "partida": "2027-06-19T05:00:00",
+              "chegada": "2027-06-19T06:35:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA8005",
+              "origem": "LIM",
+              "destino": "GRU",
+              "partida": "2027-06-19T09:15:00",
+              "chegada": "2027-06-19T16:25:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA3260",
+              "origem": "CGH",
+              "destino": "REC",
+              "partida": "2027-06-19T21:55:00",
+              "chegada": "2027-06-20T01:00:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "paradas_ida": 1,
+          "paradas_domestico": 0,
+          "paradas_volta": 2,
+          "todas_operadas_por": "LATAM (LA)"
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho; fli nao chamado.",
+        "nota": "Monitor 03/12 06:20Z: LIM-CUZ_3d 9746 (+2 vs anterior)."
       }
     ],
     "CUZ-LIM": [
@@ -84657,10 +84833,194 @@
         "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
         "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho; fli nao chamado.",
         "nota": "Monitor 03/12 00:20Z: CUZ-LIM_3d 9660 (-242 vs anterior)."
+      },
+      {
+        "data_checagem": "2026-12-03T06:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 2,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-16",
+        "volta": "2027-06-18",
+        "trechos_brl": {
+          "ida": 4162,
+          "domestico": 740,
+          "volta": 4348
+        },
+        "preco_total_brl": 9250,
+        "media_movel_30_checagens": 8754.1,
+        "variacao_pct_vs_media": 5.66,
+        "variacao_pct_vs_media_anterior": 5.8,
+        "variacao_vs_checagem_anterior_brl": 4,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/2ys4d7qc3j",
+          "domestico": "https://kiwi.com/u/nz345289g4",
+          "volta": "https://kiwi.com/u/c72jsrux8q"
+        },
+        "detalhe_voo": {
+          "ida": [
+            {
+              "voo": "LA3977",
+              "origem": "REC",
+              "destino": "CGH",
+              "partida": "2027-06-10T05:45:00",
+              "chegada": "2027-06-10T09:15:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA8122",
+              "origem": "GRU",
+              "destino": "LIM",
+              "partida": "2027-06-10T21:40:00",
+              "chegada": "2027-06-11T00:45:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA2011",
+              "origem": "LIM",
+              "destino": "CUZ",
+              "partida": "2027-06-11T05:10:00",
+              "chegada": "2027-06-11T06:35:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "domestico": [
+            {
+              "voo": "LA2239",
+              "origem": "CUZ",
+              "destino": "LIM",
+              "partida": "2027-06-16T12:00:00",
+              "chegada": "2027-06-16T13:35:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "volta": [
+            {
+              "voo": "LA8041",
+              "origem": "LIM",
+              "destino": "GRU",
+              "partida": "2027-06-18T00:30:00",
+              "chegada": "2027-06-18T07:35:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA3614",
+              "origem": "CGH",
+              "destino": "REC",
+              "partida": "2027-06-18T13:10:00",
+              "chegada": "2027-06-18T16:15:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "paradas_ida": 2,
+          "paradas_domestico": 0,
+          "paradas_volta": 1,
+          "todas_operadas_por": "LATAM (LA)"
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho; fli nao chamado.",
+        "nota": "Monitor 03/12 06:20Z: CUZ-LIM_2d 9250 (+4 vs anterior)."
+      },
+      {
+        "data_checagem": "2026-12-03T06:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 3,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-16",
+        "volta": "2027-06-19",
+        "trechos_brl": {
+          "ida": 4162,
+          "domestico": 740,
+          "volta": 4760
+        },
+        "preco_total_brl": 9662,
+        "media_movel_30_checagens": 8732.7,
+        "variacao_pct_vs_media": 10.64,
+        "variacao_pct_vs_media_anterior": 11.05,
+        "variacao_vs_checagem_anterior_brl": 2,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/2ys4d7qc3j",
+          "domestico": "https://kiwi.com/u/nz345289g4",
+          "volta": "https://kiwi.com/u/2pc59k8x5v"
+        },
+        "detalhe_voo": {
+          "ida": [
+            {
+              "voo": "LA3977",
+              "origem": "REC",
+              "destino": "CGH",
+              "partida": "2027-06-10T05:45:00",
+              "chegada": "2027-06-10T09:15:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA8122",
+              "origem": "GRU",
+              "destino": "LIM",
+              "partida": "2027-06-10T21:40:00",
+              "chegada": "2027-06-11T00:45:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA2011",
+              "origem": "LIM",
+              "destino": "CUZ",
+              "partida": "2027-06-11T05:10:00",
+              "chegada": "2027-06-11T06:35:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "domestico": [
+            {
+              "voo": "LA2239",
+              "origem": "CUZ",
+              "destino": "LIM",
+              "partida": "2027-06-16T12:00:00",
+              "chegada": "2027-06-16T13:35:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "volta": [
+            {
+              "voo": "LA8123",
+              "origem": "LIM",
+              "destino": "GRU",
+              "partida": "2027-06-19T01:45:00",
+              "chegada": "2027-06-19T08:45:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA3108",
+              "origem": "CGH",
+              "destino": "BSB",
+              "partida": "2027-06-19T13:25:00",
+              "chegada": "2027-06-19T15:10:00",
+              "aeronave": "Airbus A320"
+            },
+            {
+              "voo": "LA3234",
+              "origem": "BSB",
+              "destino": "REC",
+              "partida": "2027-06-19T16:00:00",
+              "chegada": "2027-06-19T18:30:00",
+              "aeronave": "Airbus A320"
+            }
+          ],
+          "paradas_ida": 2,
+          "paradas_domestico": 0,
+          "paradas_volta": 2,
+          "todas_operadas_por": "LATAM (LA)"
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "fonte": "Kiwi.com MCP (select_airlines=LA, adults=2, BRL), flights[0] de cada trecho; fli nao chamado.",
+        "nota": "Monitor 03/12 06:20Z: CUZ-LIM_3d 9662 (+2 vs anterior)."
       }
     ]
   },
-  "ultima_checagem": "2026-12-03T00:20:00Z",
+  "ultima_checagem": "2026-12-03T06:20:00Z",
   "ultima_tentativa_parcial": "2026-11-04T00:19:36Z",
   "ultima_tentativa_parcial_data": "2026-11-04T00:19:36Z",
   "ultima_tentativa_parcial_nota": "Monitor leve 04/11: fli 0 resultados; Kiwi LA 2 pax: {\"LIM-CUZ_2d\": 9366, \"LIM-CUZ_3d\": 9228, \"CUZ-LIM_2d\": 9218, \"CUZ-LIM_3d\": 9193}. Sem queda >=15%. melhor_combinacao_geral mantida (ref fli 24/10).",
@@ -84674,12 +85034,12 @@
     }
   },
   "ultima_cotacao_kiwi_monitor": {
-    "data": "2026-12-03T00:20:00Z",
+    "data": "2026-12-03T06:20:00Z",
     "variantes_brl": {
-      "CUZ-LIM_2d": 9246,
-      "LIM-CUZ_2d": 9330,
-      "CUZ-LIM_3d": 9660,
-      "LIM-CUZ_3d": 9744
+      "CUZ-LIM_2d": 9250,
+      "LIM-CUZ_2d": 9332,
+      "CUZ-LIM_3d": 9662,
+      "LIM-CUZ_3d": 9746
     }
   },
   "nota_monitor_12_11_12h20": "Monitor leve 12/11 12h20 rodou em paralelo ao dashboard 12h20 e obteve exatamente os mesmos precos Kiwi LA 2 pax (LIM-CUZ 2d 8537 / 3d 8466; CUZ-LIM 2d 8621 / 3d 8478); checkins nao duplicados para nao distorcer a media movel.",
@@ -84765,5 +85125,6 @@
   "nota_dashboard_02_12_12h15": "Dashboard 02/12 12:15Z: LIM-CUZ_2d 9271 (+8.83% vs media); CUZ-LIM_2d 9476 (+8.85% vs media); LIM-CUZ_3d 9669 (+14.29% vs media); CUZ-LIM_3d 9902 (+15.32% vs media). Nenhuma queda >=15%; sem push.",
   "nota_monitor_02_12_12h20": "Monitor 02/12 12:20Z: Kiwi (LA, 2 adultos, BRL) 9 trechos one-way. Ranking: LIM-CUZ_2d 9271, CUZ-LIM_2d 9476, LIM-CUZ_3d 9669, CUZ-LIM_3d 9902. Todas acima da media movel (+8% a +16%); nenhum gatilho de queda.",
   "nota_monitor_02_12_18h20": "Monitor 02/12 18h20: LIM-CUZ_2d 9272 (+8.87% vs media 8516.2, +1 vs anterior); LIM-CUZ_3d 9686 (+13.48% vs media 8535.4, +17 vs anterior); CUZ-LIM_2d 9476 (+8.49% vs media 8734.4, +0 vs anterior); CUZ-LIM_3d 9902 (+14.24% vs media 8667.7, +0 vs anterior). Nenhuma queda >=15%. Kiwi como fonte (fli nao chamado). LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas.",
-  "nota_monitor_03_12_00h20": "Monitor 03/12 00h20: LIM-CUZ_2d 9330 (+9.53% vs media 8518.0, +58 vs anterior); LIM-CUZ_3d 9744 (+13.62% vs media 8575.6, +58 vs anterior); CUZ-LIM_2d 9246 (+5.75% vs media 8743.0, -230 vs anterior); CUZ-LIM_3d 9660 (+11.03% vs media 8700.2, -242 vs anterior). Nenhuma queda >=15%. Kiwi como fonte (fli nao chamado). LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas."
+  "nota_monitor_03_12_00h20": "Monitor 03/12 00h20: LIM-CUZ_2d 9330 (+9.53% vs media 8518.0, +58 vs anterior); LIM-CUZ_3d 9744 (+13.62% vs media 8575.6, +58 vs anterior); CUZ-LIM_2d 9246 (+5.75% vs media 8743.0, -230 vs anterior); CUZ-LIM_3d 9660 (+11.03% vs media 8700.2, -242 vs anterior). Nenhuma queda >=15%. Kiwi como fonte (fli nao chamado). LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas.",
+  "nota_monitor_03_12_06h20": "Monitor 03/12 06h20: LIM-CUZ_2d 9332 (+9.36% vs media 8533.3, +2 vs anterior); LIM-CUZ_3d 9746 (+13.12% vs media 8615.9, +2 vs anterior); CUZ-LIM_2d 9250 (+5.66% vs media 8754.1, +4 vs anterior); CUZ-LIM_3d 9662 (+10.64% vs media 8732.7, +2 vs anterior). Nenhuma queda >=15%. Kiwi como fonte (fli nao chamado). LIM-LIM/CUZ-CUZ descontinuadas, nao rebuscadas."
 }
