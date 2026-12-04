@@ -11,15 +11,15 @@
   "email_diario": false,
   "latam_miles_price_tool_status": {
     "ultimo_sucesso": null,
-    "ultima_tentativa": "2026-12-04T06:19:00Z",
-    "tentativas_consecutivas_falhas": 466,
-    "ultimo_erro": "Latam-PASS MCP: Page.wait_for_selector Timeout 20000ms (input[name=\"radio-values\"] nao visivel — bloqueio Akamai provavel) (Monitor 04/12 06:19Z); state/latam_miles_price.json inexistente",
+    "ultima_tentativa": "2026-12-04T12:15:00Z",
+    "tentativas_consecutivas_falhas": 467,
+    "ultimo_erro": "Latam-PASS MCP: Page.wait_for_selector Timeout 20000ms (input[name=\"radio-values\"] nao visivel — bloqueio Akamai provavel) (Dashboard 04/12 12:15Z); state/latam_miles_price.json inexistente",
     "fonte_alternativa_local": "state/latam_miles_price.json — escrito por scraper local da Clara (cron na máquina dela), o agente só lê, nunca chama o site diretamente enquanto o bloqueio persistir. Schema e setup do cron documentados em docs/scraper-local-setup.md. Válido só se atualizado_em for das últimas 24h, senão tratar como indisponível.",
-    "fonte_alternativa_local_status_neste_ciclo": "state/latam_miles_price.json inexistente (Monitor 04/12 06:19Z) — sem preco de compra direta neste ciclo, nada inventado."
+    "fonte_alternativa_local_status_neste_ciclo": "state/latam_miles_price.json inexistente (Dashboard 04/12 12:15Z) — sem preco de compra direta neste ciclo, nada inventado."
   },
   "fli_connector_status_ciclo_atual": {
-    "ultima_tentativa": "2026-12-04T06:19:00Z",
-    "resultado": "Monitor 04/12 06:19Z: fli nao chamado; usado Kiwi (select_airlines=LA, adults=2, BRL) para os 9 trechos."
+    "ultima_tentativa": "2026-12-04T12:15:00Z",
+    "resultado": "Dashboard 04/12 12:15Z: fli nao chamado; usado Kiwi (select_airlines=LA, adults=2, BRL) para os 9 trechos."
   },
   "roteiro": {
     "fixo": false,
@@ -84,5 +84,5 @@
       "nota": "cobrir os dois tipos de promoção sempre, não só transferência — descontos de compra direta têm sua própria dinâmica (faixas por perfil de cliente, ver state/promocoes.json). A partir de 27/08/2026 checar também bônus de transferência Inter Loop/Prime → LATAM Pass, relevante para o saldo de pontos do Pedro (ver state/perfil.json.companheiro_viagem e state/saldo.json.pedro)."
     }
   ],
-  "ultimo_dashboard_completo": "2026-12-03T12:15:00Z"
+  "ultimo_dashboard_completo": "2026-12-04T12:15:00Z"
 }
