@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-04T12:15:00Z",
+  "ultima_checagem": "2026-12-04T18:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -383,7 +383,7 @@
     "passageirodeprimeira": "compra direta: edicao 'ate 65% Itau / 62% geral, milheiro R$24,50/R$26,60, ate 200k milhas' valida ate sexta (02/10) - ja notificada, expira hoje; transferencia: Livelo/Esfera/Nubank 25-35%, nada >=60%/<=48h",
     "alerta_enviado": false
   },
-  "ultima_checagem_bonus_transferencia": "2026-12-04T06:19:00Z",
+  "ultima_checagem_bonus_transferencia": "2026-12-04T18:20:00Z",
   "checagem_20261003_06h": {
     "fonte": "WebSearch passageirodeprimeira.com (transferencia + compra direta); Inter Loop/Prime sem rota LATAM Pass",
     "resultado": "Compra direta: campanha anterior encerrada 02/10, ja notificada. Transferencia: Nubank 25% ate 04/10 (<60%). Nenhum gatilho de alerta."
@@ -396,8 +396,8 @@
   "nota_ciclo_04_10_15h": "latampass.latam.com/ofertas EGRESS_BLOCKED. WebSearch passageirodeprimeira.com (transferencia + compra direta): compra direta 65%/62% valida ate sexta 02/10 = expirada, nenhum desconto ativo; transferencia Livelo/Esfera/Nubank 25-35% recorrentes, nada >=60%. Sem alerta.",
   "nota_ciclo_04_10_12h_dashboard": "Dashboard diario: WebSearch passageirodeprimeira.com (transferencia + compra). Compra direta 65%/62% encerrou 02/10, nenhum desconto ativo. Nubank Ultravioleta 25% (15%+10% Modo) ate 23h59 de 04/10, abaixo de 60%. Livelo/Esfera 25-35% recorrentes. Sem alerta; ativas sem valido_ate vencido.",
   "nota_ciclo_04_10_12h25_monitor": "Monitor leve: latampass.latam.com/ofertas EGRESS_BLOCKED. WebSearch passageirodeprimeira.com (transferencia, compra direta, Inter): compra direta 65%/62% valida ate 02/10 = expirada, nenhuma ativa; transferencia Livelo/Esfera/Nubank 25-35% recorrentes, nada >=60%/<=48h; Inter/Loop sem bonus LATAM Pass. Sem alerta.",
-  "ultima_verificacao_monitor_leve": "2026-12-04T06:19:00Z",
-  "nota_ultima_verificacao": "WebSearch passageirodeprimeira (2 queries: transferencia + compra direta): nenhuma campanha vigente em dez/2026. Transferencia so edicoes antigas 25-27% (Livelo/Esfera), nenhum >=60%; compra direta: ultima (ate 66% Itau / 63% demais) encerrada ~20/11 (ja notificada). latampass.latam.com/ofertas ENOTFOUND (EGRESS_BLOCKED). Sem alerta.",
+  "ultima_verificacao_monitor_leve": "2026-12-04T18:20:00Z",
+  "nota_ultima_verificacao": "WebSearch passageirodeprimeira (3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nenhuma campanha vigente em dez/2026. Transferencia so edicoes antigas (Livelo 27% ate 24/11, Inter Loop 25% ate 20/11, Esfera/Nubank 25%) expiradas e <60%; compra direta: ultima (66% Itau / 63% demais) encerrada 20/11 (ja notificada). latampass.latam.com/ofertas ENOTFOUND (EGRESS_BLOCKED). Sem alerta.",
   "nota_ciclo_05_10_18h": "latampass.latam.com/ofertas EGRESS_BLOCKED. WebSearch passageirodeprimeira.com (transferencia + compra direta): transferencia Livelo/Esfera/Nubank 25-35% recorrentes, nada >=60%/<=48h; compra direta so titulos 60-66% sem vigencia confirmada, ultima conhecida expirou 02/10 (ja notificada) - nao marcada ativa. Sem alerta.",
   "obs_ciclo_2026_10_05_12h": "WebSearch passageirodeprimeira.com: transferencia Livelo/Esfera/Nubank 25-35% recorrentes, nada >=60%/<=48h; compra direta: resultados sao da campanha ate 65% que encerrou sexta 02/10 (nao confirmada ativa hoje). Sem alerta.",
   "obs_ciclo_2026_10_05_dashboard": "WebSearch passageirodeprimeira.com: transferencia Livelo/Esfera/Nubank 25-35% recorrentes (Nubank 25% Modo LATAM Pass expirou 04/10), nada >=60%/<=48h; compra direta so titulos antigos (ate 65%, encerrou 02/10), nao ativa. Sem alerta.",
@@ -671,6 +671,14 @@
       "pagina_oficial": "ENOTFOUND (EGRESS_BLOCKED)",
       "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog terceiros, confianca media)",
       "push": false
+    },
+    {
+      "data": "2026-12-04T18:20:00Z",
+      "transferencia": "sem bonus vigente LATAM Pass (Livelo 27% ate 24/11, Inter Loop 25% ate 20/11, Esfera/Nubank 25% — expiradas, <60%)",
+      "compra_direta": "nenhuma campanha vigente (ultima ate 66%/63% encerrou 20/11, ja notificada)",
+      "pagina_oficial": "ENOTFOUND (EGRESS_BLOCKED)",
+      "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog terceiros, confianca media)",
+      "push": false
     }
   ],
   "nota_ciclo_19_11_dashboard_12h20": "Dashboard 19/11 12h20: compra direta — Esquenta LATAM Friday 63% (R$25,90) ate 20/11, ja_notificada=true. Transferencia — nenhum bonus LATAM Pass ativo (Livelo/Esfera/Nubank). latampass.latam.com/ofertas ENOTFOUND. Expiradas movidas: 0.",
@@ -738,5 +746,6 @@
   "nota_monitor_03_12_18h20": "Monitor 03/12 18:20Z: latampass.latam.com/pt_br/ofertas -> ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nenhuma campanha nova vigente em dez/2026. Compra direta: ultima (ate 66% Itau / 63% demais, CPM R$23,80 / R$25,90) encerrada 20/11. Transferencia: so edicoes antigas (Livelo 27% ate 24/11, Esfera 25%, Inter Loop 25% ate 20/11, Nubank 25% ate 06/09) — expiradas e <60%. Ativas inalteradas (modo-latam-pass-nubank permanente; missao ate 18/12 — sem gatilho). Nenhum push.",
   "nota_monitor_04_12_00h20": "Monitor 04/12 00:20Z: latampass.latam.com/pt_br/ofertas -> ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 2 queries: transferencia Livelo/Esfera/Nubank/Inter, compra direta): nenhuma campanha nova vigente em dez/2026. Compra direta: ultima (ate 66% Itau / 63% demais, CPM R$23,80 / R$25,90) encerrada 20/11 (ja notificada). Transferencia: so edicoes antigas (Livelo 27% ate 24/11, Inter Loop 25% ate 20/11, Esfera 25%, Nubank 25% ate 06/09) — expiradas e <60%. Ativas inalteradas (modo-latam-pass-nubank permanente; missao ate 18/12 — sem gatilho). Nenhum push.",
   "nota_monitor_04_12_06h19": "Monitor 04/12 06:19Z: latampass.latam.com/pt_br/ofertas -> ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros, confianca media; 2 queries: transferencia Livelo/Esfera/Nubank/Inter, compra direta): nada novo vigente. Ativas inalteradas (modo-latam-pass-nubank permanente; missao ate 18/12 — sem gatilho). Nenhum push.",
-  "nota_dashboard_04_12_12h15": "Dashboard 04/12 12:15Z: latampass.latam.com/pt_br/ofertas -> ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros, confianca media; 2 queries: transferencia Livelo/Esfera/Nubank, compra direta): nada vigente em dez/2026 (ultimo desconto compra ate 20/11; Livelo 27% encerrado 24/11). Ativas inalteradas (modo-latam-pass-nubank permanente; missao ate 18/12). Nenhum gatilho, nenhum push."
+  "nota_dashboard_04_12_12h15": "Dashboard 04/12 12:15Z: latampass.latam.com/pt_br/ofertas -> ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros, confianca media; 2 queries: transferencia Livelo/Esfera/Nubank, compra direta): nada vigente em dez/2026 (ultimo desconto compra ate 20/11; Livelo 27% encerrado 24/11). Ativas inalteradas (modo-latam-pass-nubank permanente; missao ate 18/12). Nenhum gatilho, nenhum push.",
+  "nota_monitor_04_12_18h20": "Monitor 04/12 18:20Z: latampass.latam.com/pt_br/ofertas -> ENOTFOUND/EGRESS_BLOCKED; Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros, confianca media; 3 queries): nada novo vigente. Ativas inalteradas (modo-latam-pass-nubank permanente; missao ate 18/12 — sem gatilho). Nenhum push."
 }
