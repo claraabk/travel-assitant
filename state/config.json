@@ -11,15 +11,15 @@
   "email_diario": false,
   "latam_miles_price_tool_status": {
     "ultimo_sucesso": null,
-    "ultima_tentativa": "2026-12-05T12:15:00Z",
-    "tentativas_consecutivas_falhas": 472,
-    "ultimo_erro": "Latam-PASS MCP: Page.wait_for_selector Timeout 20000ms (input[name=\"radio-values\"] nao visivel — bloqueio Akamai provavel) (Dashboard 05/12 12:15Z); state/latam_miles_price.json inexistente",
+    "ultima_tentativa": "2026-12-05T12:20:00Z",
+    "tentativas_consecutivas_falhas": 473,
+    "ultimo_erro": "Latam-PASS MCP: Page.wait_for_selector Timeout 20000ms (input[name=\"radio-values\"] nao visivel — bloqueio Akamai provavel) (Monitor 05/12 12:20Z); state/latam_miles_price.json inexistente",
     "fonte_alternativa_local": "state/latam_miles_price.json — escrito por scraper local da Clara (cron na máquina dela), o agente só lê, nunca chama o site diretamente enquanto o bloqueio persistir. Schema e setup do cron documentados em docs/scraper-local-setup.md. Válido só se atualizado_em for das últimas 24h, senão tratar como indisponível.",
-    "fonte_alternativa_local_status_neste_ciclo": "state/latam_miles_price.json inexistente (Dashboard 05/12 12:15Z) — sem preco de compra direta neste ciclo, nada inventado."
+    "fonte_alternativa_local_status_neste_ciclo": "state/latam_miles_price.json inexistente (Monitor 05/12 12:20Z) — sem preco de compra direta neste ciclo, nada inventado."
   },
   "fli_connector_status_ciclo_atual": {
-    "ultima_tentativa": "2026-12-05T12:15:00Z",
-    "resultado": "Dashboard 05/12 12:15Z: fli nao chamado; usado Kiwi (select_airlines=LA, adults=2, BRL) para os 9 trechos + alternativas sem alerta."
+    "ultima_tentativa": "2026-12-05T12:20:00Z",
+    "resultado": "Monitor 05/12 12:20Z: fli nao chamado; usado Kiwi (select_airlines=LA, adults=2, BRL) para os 9 trechos."
   },
   "roteiro": {
     "fixo": false,
@@ -60,9 +60,9 @@
   },
   "latampass_ofertas_page_status": {
     "url": "https://latampass.latam.com/pt_br/ofertas",
-    "ultima_tentativa": "2026-12-05T12:15:00Z",
-    "resultado": "WebFetch ENOTFOUND latampass.latam.com (EGRESS_BLOCKED) — Dashboard 05/12 12:15Z",
-    "ultimo_erro": "WebFetch: getaddrinfo ENOTFOUND latampass.latam.com (EGRESS_BLOCKED) Dashboard 05/12 12:15Z"
+    "ultima_tentativa": "2026-12-05T12:20:00Z",
+    "resultado": "WebFetch ENOTFOUND latampass.latam.com (EGRESS_BLOCKED) — Monitor 05/12 12:20Z",
+    "ultimo_erro": "WebFetch ENOTFOUND latampass.latam.com (EGRESS_BLOCKED) — Monitor 05/12 12:20Z"
   },
   "fontes_monitoradas_promocoes": [
     {
