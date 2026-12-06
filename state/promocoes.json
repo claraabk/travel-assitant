@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-06T00:19:00Z",
+  "ultima_checagem": "2026-12-06T06:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -762,5 +762,5 @@
   "nota_dashboard_05_12_12h15": "Dashboard 05/12 12:15Z: latampass.latam.com/pt_br/ofertas ENOTFOUND (EGRESS_BLOCKED). Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros, confianca media; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada vigente em dez/2026 (compra direta ate 66% expirou 20/11; Livelo 27%/25%, Esfera 25%, Nubank 25%, Inter Loop 25% ja encerrados). Ativas inalteradas (modo-latam-pass-nubank permanente; missao ate 18/12, sem gatilho). Expiradas movidas neste ciclo: 0. Nenhum push.",
   "nota_monitor_05_12_12h20": "Monitor 05/12 12:20Z: nada novo. Ativas inalteradas (modo-latam-pass-nubank permanente; missao ate 18/12, sem gatilho). Expiradas movidas: 0. Nenhum push.",
   "nota_monitor_05_12_18h20": "Monitor 05/12 18:20Z: latampass.latam.com/pt_br/ofertas ENOTFOUND (EGRESS_BLOCKED). Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros, confianca media; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo. Compra direta: ultima campanha (ate 66%/63%) expirou 20/11, nenhuma ativa. Transferencia: nenhum bonus >=60%; Inter Loop 25% expirado 20/11. Ativas inalteradas (modo-latam-pass-nubank permanente; missao +1.500 milhas ate 18/12, sem gatilho). Nenhum push.",
-  "nota_ultimo_monitor": "Monitor 06/12 00h19Z: passageirodeprimeira (3 buscas: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop) sem promocao nova ativa. Ultima compra direta (63%/66%) encerrou 20/11; Inter Loop 25% encerrou 20/11; missao 1.500 milhas segue ate 18/12. Nada a notificar."
+  "nota_ultimo_monitor": "Monitor 06/12 06h20Z: latampass.latam.com/pt_br/ofertas ENOTFOUND (EGRESS_BLOCKED); Latam-PASS timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros, confianca media; 3 buscas: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): sem promocao nova ativa. Compra direta: ultima campanha (ate 66%) encerrou 20/11. Transferencia: nenhum bonus >=60%; Inter Loop 25% encerrou 20/11; missao 1.500 milhas segue ate 18/12. Expiradas movidas: 0. Nada a notificar."
 }
