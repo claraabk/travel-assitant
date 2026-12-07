@@ -35,7 +35,7 @@
     "passageiros": 2,
     "dias_cusco": 6,
     "dias_lima": 2,
-    "data_checagem": "2026-12-07T12:15:00Z",
+    "data_checagem": "2026-12-07T18:20:00Z",
     "segunda": "LIM-CUZ_3d",
     "diferenca_segunda_brl": 121,
     "ranking_ciclo": [
@@ -71,10 +71,10 @@
     },
     "anterior": {
       "variante": "LIM-CUZ_2d",
-      "preco_total_brl": 9388,
-      "data_checagem": "2026-12-07T12:20:00Z"
+      "preco_total_brl": 9390,
+      "data_checagem": "2026-12-07T12:15:00Z"
     },
-    "nota": "Dashboard 07/12 12h15Z: lider LIM-CUZ_2d R$9390 (2a LIM-CUZ_3d +R$121). Sem queda >=15% vs media."
+    "nota": "Monitor 07/12 18h20Z: lider LIM-CUZ_2d R$9390 (2a LIM-CUZ_3d +R$121). Sem queda >=15% vs media."
   },
   "checagens": {
     "LIM-LIM": [
@@ -47522,6 +47522,62 @@
         },
         "fonte": "Kiwi search-flight (select_airlines=LA, adults=2, BRL), 9 trechos one-way",
         "nota": "Dashboard 07/12 12h15Z"
+      },
+      {
+        "data_checagem": "2026-12-07T18:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 2,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-12",
+        "volta": "2027-06-18",
+        "trechos_brl": {
+          "ida": 3888,
+          "domestico": 841,
+          "volta": 4661
+        },
+        "preco_total_brl": 9390,
+        "media_movel_30_checagens": 9333.7,
+        "variacao_pct_vs_media": 0.6,
+        "variacao_pct_vs_media_anterior": 0.84,
+        "variacao_vs_checagem_anterior_brl": 0,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/tv3frucb4s",
+          "domestico": "https://kiwi.com/u/7tmcs8yqsj",
+          "volta": "https://kiwi.com/u/s4jfquys22"
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "fonte": "Kiwi search-flight (select_airlines=LA, adults=2, BRL), 9 trechos one-way",
+        "nota": "Monitor 07/12 18h20Z — precos identicos ao Dashboard 12h15Z; detalhe_voo reaproveitado do ultimo checkin completo."
+      },
+      {
+        "data_checagem": "2026-12-07T18:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 3,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-13",
+        "volta": "2027-06-19",
+        "trechos_brl": {
+          "ida": 3888,
+          "domestico": 838,
+          "volta": 4785
+        },
+        "preco_total_brl": 9511,
+        "media_movel_30_checagens": 9501.5,
+        "variacao_pct_vs_media": 0.1,
+        "variacao_pct_vs_media_anterior": 0.37,
+        "variacao_vs_checagem_anterior_brl": 0,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/tv3frucb4s",
+          "domestico": "https://kiwi.com/u/923qrmscum",
+          "volta": "https://kiwi.com/u/gw24swpzvv"
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "fonte": "Kiwi search-flight (select_airlines=LA, adults=2, BRL), 9 trechos one-way",
+        "nota": "Monitor 07/12 18h20Z — precos identicos ao Dashboard 12h15Z; detalhe_voo reaproveitado do ultimo checkin completo."
       }
     ],
     "CUZ-LIM": [
@@ -95771,10 +95827,66 @@
         },
         "fonte": "Kiwi search-flight (select_airlines=LA, adults=2, BRL), 9 trechos one-way",
         "nota": "Dashboard 07/12 12h15Z"
+      },
+      {
+        "data_checagem": "2026-12-07T18:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 2,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-16",
+        "volta": "2027-06-18",
+        "trechos_brl": {
+          "ida": 4477,
+          "domestico": 752,
+          "volta": 4888
+        },
+        "preco_total_brl": 10117,
+        "media_movel_30_checagens": 9506.9,
+        "variacao_pct_vs_media": 6.42,
+        "variacao_pct_vs_media_anterior": 6.76,
+        "variacao_vs_checagem_anterior_brl": 0,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/tzn66jptdv",
+          "domestico": "https://kiwi.com/u/hqkyjb92j7",
+          "volta": "https://kiwi.com/u/rfwvx64tvb"
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "fonte": "Kiwi search-flight (select_airlines=LA, adults=2, BRL), 9 trechos one-way",
+        "nota": "Monitor 07/12 18h20Z — precos identicos ao Dashboard 12h15Z; detalhe_voo reaproveitado do ultimo checkin completo."
+      },
+      {
+        "data_checagem": "2026-12-07T18:20:00Z",
+        "passageiros": 2,
+        "moeda": "BRL",
+        "dias_cusco": 6,
+        "dias_lima": 3,
+        "ida": "2027-06-10",
+        "domestico": "2027-06-16",
+        "volta": "2027-06-19",
+        "trechos_brl": {
+          "ida": 4477,
+          "domestico": 752,
+          "volta": 4338
+        },
+        "preco_total_brl": 9567,
+        "media_movel_30_checagens": 9640.6,
+        "variacao_pct_vs_media": -0.76,
+        "variacao_pct_vs_media_anterior": -0.64,
+        "variacao_vs_checagem_anterior_brl": 0,
+        "booking_url_trechos": {
+          "ida": "https://kiwi.com/u/tzn66jptdv",
+          "domestico": "https://kiwi.com/u/hqkyjb92j7",
+          "volta": "https://kiwi.com/u/7hw6m6un4x"
+        },
+        "classe_tarifa": "Economy (tarifa mais barata; presumir nao reembolsavel ate confirmar no checkout)",
+        "fonte": "Kiwi search-flight (select_airlines=LA, adults=2, BRL), 9 trechos one-way",
+        "nota": "Monitor 07/12 18h20Z — precos identicos ao Dashboard 12h15Z; detalhe_voo reaproveitado do ultimo checkin completo."
       }
     ]
   },
-  "ultima_checagem": "2026-12-07T12:20:00Z",
+  "ultima_checagem": "2026-12-07T18:20:00Z",
   "ultima_tentativa_parcial": "2026-11-04T00:19:36Z",
   "ultima_tentativa_parcial_data": "2026-11-04T00:19:36Z",
   "ultima_tentativa_parcial_nota": "Monitor leve 04/11: fli 0 resultados; Kiwi LA 2 pax: {\"LIM-CUZ_2d\": 9366, \"LIM-CUZ_3d\": 9228, \"CUZ-LIM_2d\": 9218, \"CUZ-LIM_3d\": 9193}. Sem queda >=15%. melhor_combinacao_geral mantida (ref fli 24/10).",
@@ -95788,12 +95900,12 @@
     }
   },
   "ultima_cotacao_kiwi_monitor": {
-    "data": "2026-12-07T12:20:00Z",
+    "data": "2026-12-07T18:20:00Z",
     "variantes_brl": {
-      "LIM-CUZ_2d": 9388,
-      "LIM-CUZ_3d": 9509,
-      "CUZ-LIM_3d": 9562,
-      "CUZ-LIM_2d": 9687
+      "LIM-CUZ_2d": 9390,
+      "LIM-CUZ_3d": 9511,
+      "CUZ-LIM_3d": 9567,
+      "CUZ-LIM_2d": 10117
     }
   },
   "nota_monitor_12_11_12h20": "Monitor leve 12/11 12h20 rodou em paralelo ao dashboard 12h20 e obteve exatamente os mesmos precos Kiwi LA 2 pax (LIM-CUZ 2d 8537 / 3d 8466; CUZ-LIM 2d 8621 / 3d 8478); checkins nao duplicados para nao distorcer a media movel.",
