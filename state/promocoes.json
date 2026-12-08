@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-08T06:20:00Z",
+  "ultima_checagem": "2026-12-08T12:15:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -695,6 +695,14 @@
       "pagina_oficial": "ENOTFOUND (EGRESS_BLOCKED)",
       "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog terceiros, confianca media; 3 queries)",
       "push": false
+    },
+    {
+      "data": "2026-12-08T12:15:00Z",
+      "transferencia": "sem bonus vigente LATAM Pass (Livelo 27%, Esfera 25%, Nubank 25%/Croma 35%, Inter Loop 25% — todos encerrados, <60%)",
+      "compra_direta": "nenhuma campanha vigente (ultima ate 66% encerrou ~20/11, ja notificada)",
+      "pagina_oficial": "ENOTFOUND (EGRESS_BLOCKED)",
+      "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog terceiros, confianca media; 4 queries)",
+      "push": false
     }
   ],
   "nota_ciclo_19_11_dashboard_12h20": "Dashboard 19/11 12h20: compra direta — Esquenta LATAM Friday 63% (R$25,90) ate 20/11, ja_notificada=true. Transferencia — nenhum bonus LATAM Pass ativo (Livelo/Esfera/Nubank). latampass.latam.com/ofertas ENOTFOUND. Expiradas movidas: 0.",
@@ -780,5 +788,6 @@
   "nota_monitor_07_12_18h20": "Monitor 07/12 18h20Z: pagina oficial ENOTFOUND; WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop) sem promocao nova — so itens ja expirados (Esquenta Friday 20/11, Inter Loop 25% 20/11, Livelo 27%) e a Missao 1.500 milhas ja registrada (ate 18/12). Sem push.",
   "nota_monitor_07_12_18h25": "Monitor 07/12 18h25Z: pagina oficial ENOTFOUND (EGRESS_BLOCKED); Latam-PASS MCP timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo para dez/2026 — compra direta ate 66% encerrada ~20/11; Livelo 27% encerrada 24/11; Inter Loop 25% (so Win) encerrada 20/11; Esfera 25% encerrada set/2026. Sem promocao ativa nova, nenhum push.",
   "nota_monitor_08_12_00h20": "Monitor 08/12 00h20Z: pagina oficial ENOTFOUND (EGRESS_BLOCKED); Latam-PASS MCP timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo para dez/2026 — compra direta ate 66% encerrada ~20/11; Livelo 27% e Inter Loop 25% (so Win) encerradas em nov; nenhum bonus >=60% nem desconto de compra direta ativo. Ativas inalteradas (modo-latam-pass-nubank permanente; missao transferencias bancarias ate 18/12). Nenhum push.",
-  "nota_monitor_08_12_06h20": "Monitor 08/12 06h20Z: pagina oficial ENOTFOUND (EGRESS_BLOCKED); Latam-PASS MCP timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo — compra direta ate 66% encerrada ~20/11; PicPay 25% ate 06/12, Livelo 27%, cartoes 25%, Sicredi 25% e Inter Loop 25% (so Win) encerradas; nenhum bonus >=60% nem desconto de compra direta ativo. Ativas inalteradas (modo-latam-pass-nubank permanente; missao transferencias bancarias ate 18/12). Nenhum push."
+  "nota_monitor_08_12_06h20": "Monitor 08/12 06h20Z: pagina oficial ENOTFOUND (EGRESS_BLOCKED); Latam-PASS MCP timeout (Akamai). WebSearch passageirodeprimeira.com (blog terceiros; 3 queries: transferencia Livelo/Esfera/Nubank, compra direta, Inter Loop): nada novo — compra direta ate 66% encerrada ~20/11; PicPay 25% ate 06/12, Livelo 27%, cartoes 25%, Sicredi 25% e Inter Loop 25% (so Win) encerradas; nenhum bonus >=60% nem desconto de compra direta ativo. Ativas inalteradas (modo-latam-pass-nubank permanente; missao transferencias bancarias ate 18/12). Nenhum push.",
+  "nota_dashboard_08_12_12h15": "Dashboard 08/12 12h15Z: latampass.latam.com/pt_br/ofertas inacessivel (ENOTFOUND); Latam-PASS MCP timeout (Akamai). WebSearch passageirodeprimeira.com (transferencia + compra direta + Inter Loop): nada novo. Ativas mantidas: Modo LATAM Pass Nubank (permanente), Missao LATAM Pass +1.500 (ate 18/12). Movidas para expiradas: 0. Nenhum push."
 }
