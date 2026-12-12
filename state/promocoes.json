@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-12T12:20:00Z",
+  "ultima_checagem": "2026-12-12T18:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -863,5 +863,13 @@
     "push": false,
     "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog de terceiros, confianca media; 3 queries)"
   },
-  "checagem_2026-12-12T12": "Monitor 12/12 12h20Z: latampass.latam.com/pt_br/ofertas ENOTFOUND. WebSearch passageirodeprimeira.com (3 queries: transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop): nenhuma promocao nova/ativa para dez/2026 — ultimos resultados (66% compra ate 20/11; Inter Loop 25% ate 20/11; cartoes 25% ate 29/11) ja expirados/registrados. Sem bonus >=60% nem desconto de compra direta ativo -> sem push."
+  "checagem_2026-12-12T12": "Monitor 12/12 12h20Z: latampass.latam.com/pt_br/ofertas ENOTFOUND. WebSearch passageirodeprimeira.com (3 queries: transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop): nenhuma promocao nova/ativa para dez/2026 — ultimos resultados (66% compra ate 20/11; Inter Loop 25% ate 20/11; cartoes 25% ate 29/11) ja expirados/registrados. Sem bonus >=60% nem desconto de compra direta ativo -> sem push.",
+  "nota_ciclo_12_12_monitor_18h20": {
+    "latampass_ofertas": "falhou (WebFetch: getaddrinfo ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
+    "busca_transferencia": "passageirodeprimeira.com: so campanhas encerradas (Livelo 25-27% ate 22/09, Esfera 25%, Nubank 25% ate 06/09, Inter Loop 25% ate 20/11). Nenhum bonus >=60% nem prazo <=48h.",
+    "busca_compra_direta": "passageirodeprimeira.com: ultima campanha (ate 66%, R$ 23,80 Itau / R$ 25,90 demais, ate ~20/11) encerrada e ja registrada; nenhum desconto de compra direta vigente em 12/12.",
+    "ativas_mantidas": "modo-latam-pass-nubank (permanente) e missao-latam-pass-transferencias-bancarias-dez2026 (ativacao ate 18/12) — inalteradas, sem novo push.",
+    "push": false,
+    "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog de terceiros, confianca media)"
+  }
 }
