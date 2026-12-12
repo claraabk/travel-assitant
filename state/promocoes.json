@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-12T12:15:00Z",
+  "ultima_checagem": "2026-12-12T12:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -862,5 +862,6 @@
     "movidas_para_expiradas": [],
     "push": false,
     "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog de terceiros, confianca media; 3 queries)"
-  }
+  },
+  "checagem_2026-12-12T12": "Monitor 12/12 12h20Z: latampass.latam.com/pt_br/ofertas ENOTFOUND. WebSearch passageirodeprimeira.com (3 queries: transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop): nenhuma promocao nova/ativa para dez/2026 — ultimos resultados (66% compra ate 20/11; Inter Loop 25% ate 20/11; cartoes 25% ate 29/11) ja expirados/registrados. Sem bonus >=60% nem desconto de compra direta ativo -> sem push."
 }
