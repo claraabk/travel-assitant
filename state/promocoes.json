@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-12T06:20:00Z",
+  "ultima_checagem": "2026-12-12T12:15:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -727,6 +727,14 @@
       "pagina_oficial": "ENOTFOUND",
       "fonte": "WebSearch allowed_domains=passageirodeprimeira.com",
       "push": false
+    },
+    {
+      "data": "2026-12-12T12:15:00Z",
+      "transferencia": "sem bonus vigente LATAM Pass (<60%, encerrados)",
+      "compra_direta": "nenhuma campanha ativa",
+      "pagina_oficial": "ENOTFOUND",
+      "fonte": "WebSearch allowed_domains=passageirodeprimeira.com",
+      "push": false
     }
   ],
   "nota_ciclo_19_11_dashboard_12h20": "Dashboard 19/11 12h20: compra direta — Esquenta LATAM Friday 63% (R$25,90) ate 20/11, ja_notificada=true. Transferencia — nenhum bonus LATAM Pass ativo (Livelo/Esfera/Nubank). latampass.latam.com/ofertas ENOTFOUND. Expiradas movidas: 0.",
@@ -842,6 +850,16 @@
     "busca_transferencia": "passageirodeprimeira.com: so campanhas encerradas (Livelo 25-27%, Esfera 25%, Nubank 25%, Inter Loop 25% ate 20/11). Nenhum bonus >=60% nem prazo <=48h.",
     "busca_compra_direta": "passageirodeprimeira.com: ultima campanha ate 66% encerrada ~20/11/2026 (ja notificada); nenhuma compra direta com desconto vigente em 12/12.",
     "ativas_mantidas": "modo-latam-pass-nubank (permanente) e missao-latam-pass-transferencias-bancarias-dez2026 (ate 18/12) — inalteradas, sem novo push.",
+    "push": false,
+    "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog de terceiros, confianca media; 3 queries)"
+  },
+  "nota_ciclo_12_12_dashboard_12h15": {
+    "latampass_ofertas": "falhou (WebFetch: getaddrinfo ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
+    "busca_transferencia": "passageirodeprimeira.com: so campanhas encerradas (Livelo 25-27%, Esfera 25%, Nubank 25%). Nenhum bonus >=60% nem prazo <=48h.",
+    "busca_compra_direta": "passageirodeprimeira.com: ultima campanha (ate 66% Itau / 63% demais, ate ~20/11) encerrada; nenhum desconto vigente em 12/12.",
+    "busca_inter_loop": "Inter Loop -> LATAM Pass 25% (so Inter Win, ate 20/11/2026) encerrada; nada vigente.",
+    "ativas_mantidas": "modo-latam-pass-nubank (permanente) e missao-latam-pass-transferencias-bancarias-dez2026 (ate 18/12)",
+    "movidas_para_expiradas": [],
     "push": false,
     "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog de terceiros, confianca media; 3 queries)"
   }
