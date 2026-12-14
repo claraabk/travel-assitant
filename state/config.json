@@ -11,15 +11,15 @@
   "email_diario": false,
   "latam_miles_price_tool_status": {
     "ultimo_sucesso": null,
-    "ultima_tentativa": "2026-12-13T18:20:00Z",
-    "tentativas_consecutivas_falhas": 514,
-    "ultimo_erro": "Latam-PASS MCP: Page.wait_for_selector Timeout 20000ms (input[name=\"radio-values\"] nao visivel — bloqueio Akamai provavel) (Monitor 13/12 18h20Z); state/latam_miles_price.json inexistente",
+    "ultima_tentativa": "2026-12-14T00:20:00Z",
+    "tentativas_consecutivas_falhas": 515,
+    "ultimo_erro": "Latam-PASS MCP: Page.wait_for_selector Timeout 20000ms (input[name=\"radio-values\"] nao visivel — bloqueio Akamai provavel) (Monitor 14/12 00h20Z); state/latam_miles_price.json inexistente",
     "fonte_alternativa_local": "state/latam_miles_price.json — escrito por scraper local da Clara (cron na máquina dela), o agente só lê, nunca chama o site diretamente enquanto o bloqueio persistir. Schema e setup do cron documentados em docs/scraper-local-setup.md. Válido só se atualizado_em for das últimas 24h, senão tratar como indisponível.",
-    "fonte_alternativa_local_status_neste_ciclo": "state/latam_miles_price.json inexistente (Monitor 13/12 18h20Z) — sem preco de compra direta neste ciclo, nada inventado."
+    "fonte_alternativa_local_status_neste_ciclo": "state/latam_miles_price.json inexistente (Monitor 14/12 00h20Z) — sem preco de compra direta neste ciclo, nada inventado."
   },
   "fli_connector_status_ciclo_atual": {
-    "ultima_tentativa": "2026-12-13T18:20:00Z",
-    "resultado": "Monitor 13/12 18h20Z: fli nao chamado (0 voos LA 2pax nos ciclos anteriores); usado Kiwi (select_airlines=LA, adults=2, BRL) com 6 buscas one-way, todas com sucesso."
+    "ultima_tentativa": "2026-12-14T00:20:00Z",
+    "resultado": "Monitor 14/12 00h20Z: fli nao chamado (0 voos LA 2pax nos ciclos anteriores); usado Kiwi (select_airlines=LA, adults=2, BRL) com 6 buscas one-way, todas com sucesso."
   },
   "roteiro": {
     "fixo": false,
