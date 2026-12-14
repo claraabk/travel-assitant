@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-14T06:20:00Z",
+  "ultima_checagem": "2026-12-14T12:15:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -945,6 +945,15 @@
     "busca_transferencia": "passageirodeprimeira.com: so campanhas encerradas (Livelo 25-27%, Esfera 25%, Nubank 25% ate 06/09, Inter Loop 25% ate 20/11). Nenhum bonus >=60% nem prazo <=48h.",
     "busca_compra_direta": "passageirodeprimeira.com: ultima campanha (ate 66%, R$ 23,80 Itau / R$ 25,90 demais, ate ~20/11) encerrada e ja registrada; nenhum desconto de compra direta vigente em 14/12.",
     "ativas_mantidas": "modo-latam-pass-nubank e missao-latam-pass-transferencias-bancarias-dez2026 inalteradas, sem novo push.",
+    "push": false,
+    "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog de terceiros, confianca media)"
+  },
+  "nota_ciclo_14_12_dashboard_12h15": {
+    "latampass_ofertas": "falhou (WebFetch: getaddrinfo ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
+    "busca_transferencia": "passageirodeprimeira.com: so campanhas encerradas (Livelo 25-27%, Esfera 25%, Nubank 25%, Inter Loop 25% ate 20/11 — ja em expiradas). Nenhum bonus >=60% nem prazo <=48h.",
+    "busca_compra_direta": "passageirodeprimeira.com: ultima campanha (ate 66%/63% demais clientes, ate ~20/11) encerrada e ja registrada; nenhum desconto de compra direta vigente em 14/12.",
+    "busca_inter": "Inter Loop 25% (so clientes Win, ate 20/11/2026) encerrada; nada novo para Inter Prime.",
+    "ativas_mantidas": "modo-latam-pass-nubank e missao-latam-pass-transferencias-bancarias-dez2026 (ate 18/12) mantidas; expiradas movidas: nenhuma",
     "push": false,
     "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog de terceiros, confianca media)"
   }
