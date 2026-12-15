@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-15T12:20:00Z",
+  "ultima_checagem": "2026-12-15T18:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -52,7 +52,8 @@
       "ja_notificada": false,
       "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
       "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara.",
-      "ultima_confirmacao": "2026-12-15T12:20:00Z"
+      "ultima_confirmacao": "2026-12-15T12:20:00Z",
+      "ultima_verificacao": "2026-12-15T18:20:00Z"
     }
   ],
   "expiradas": [
@@ -1023,5 +1024,6 @@
     "expiradas_movidas": [],
     "push": "nao — nenhum gatilho atingido."
   },
-  "nota_ultimo_ciclo": "Monitor 15/12 12h20Z: 3 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop). Nubank UV 35% 1a transf ate 20/12 reconfirmada (abaixo de 60%, prazo >48h). Sem desconto de compra direta ativo (ultimo 66%/63% ja expirado em nov). Inter Loop 25% expirou 20/11. Livelo/Esfera sem bonus vigente. Nenhuma promocao nova; nenhum push."
+  "nota_ultimo_ciclo": "Monitor 15/12 18h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (abaixo de 60%, prazo >48h -> sem push). Sem desconto de compra direta ativo (ultimo 66%/63% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out; Livelo 25-27% sem data vigente. Nenhuma promocao nova; nenhum push.",
+  "nota_ciclo_15_12_monitor_18h20": "Monitor 15/12 18h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (abaixo de 60%, prazo >48h -> sem push). Sem desconto de compra direta ativo (ultimo 66%/63% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out; Livelo 25-27% sem data vigente. Nenhuma promocao nova; nenhum push."
 }
