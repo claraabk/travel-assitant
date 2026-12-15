@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-15T00:20:00Z",
+  "ultima_checagem": "2026-12-15T06:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -51,7 +51,8 @@
       "detectada_em": "2026-12-15T00:20:00Z",
       "ja_notificada": false,
       "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
-      "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara."
+      "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara.",
+      "ultima_confirmacao": "2026-12-15T06:20:00Z"
     }
   ],
   "expiradas": [
@@ -1003,6 +1004,13 @@
     "latampass_ofertas": "falhou (WebFetch: getaddrinfo ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
     "busca_transferencia": "passageirodeprimeira.com: NOVO — Nubank Ultravioleta 35% na 1a transferencia do Modo LATAM Pass ate 20/12/2026 (adicionado em ativas). Livelo/Esfera: so campanhas encerradas. Nenhum bonus >=60% nem prazo <=48h.",
     "busca_compra_direta": "passageirodeprimeira.com: ultimas campanhas (ate 66%, nov/2026) encerradas e ja registradas; nenhum desconto de compra direta vigente em 15/12.",
+    "missao_transferencias_bancarias": "segue ativa ate 18/12 (ja em ativas).",
+    "push": "nao — nenhum gatilho atingido."
+  },
+  "nota_ciclo_15_12_monitor_06h20": {
+    "latampass_ofertas": "falhou (WebFetch: getaddrinfo ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
+    "busca_transferencia": "passageirodeprimeira.com (blog de terceiros): Nubank Ultravioleta 35% na 1a transferencia do Modo LATAM Pass ate 20/12/2026 segue ativa (ja em ativas; 35% < 60%, sem gatilho). Livelo/Esfera 25-27%: so campanhas encerradas. Inter: nada. Nenhum bonus >=60% nem prazo <=48h.",
+    "busca_compra_direta": "passageirodeprimeira.com: ultima campanha (ate 66% Itau / 63% inscritos, milheiro R$23,80/R$25,90, ate 20/11) encerrada; nenhum desconto de compra direta vigente em 15/12.",
     "missao_transferencias_bancarias": "segue ativa ate 18/12 (ja em ativas).",
     "push": "nao — nenhum gatilho atingido."
   }
