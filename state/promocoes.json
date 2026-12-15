@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-15T12:15:00Z",
+  "ultima_checagem": "2026-12-15T12:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -52,7 +52,7 @@
       "ja_notificada": false,
       "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
       "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara.",
-      "ultima_confirmacao": "2026-12-15T06:20:00Z"
+      "ultima_confirmacao": "2026-12-15T12:20:00Z"
     }
   ],
   "expiradas": [
@@ -1022,5 +1022,6 @@
     "busca_inter": "Inter Loop 25% (parceria nova, so clientes Win, ate 20/11/2026) ja registrada em expiradas (inter-loop-latam-pass-25pct-nov2026); nada vigente.",
     "expiradas_movidas": [],
     "push": "nao — nenhum gatilho atingido."
-  }
+  },
+  "nota_ultimo_ciclo": "Monitor 15/12 12h20Z: 3 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop). Nubank UV 35% 1a transf ate 20/12 reconfirmada (abaixo de 60%, prazo >48h). Sem desconto de compra direta ativo (ultimo 66%/63% ja expirado em nov). Inter Loop 25% expirou 20/11. Livelo/Esfera sem bonus vigente. Nenhuma promocao nova; nenhum push."
 }
