@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-14T18:20:00Z",
+  "ultima_checagem": "2026-12-15T00:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -35,6 +35,23 @@
       "ja_notificada": false,
       "motivo_sem_push": "Bonus fixo pequeno, nao e bonus >=60% nem desconto de compra direta. Fica so no dashboard.",
       "acao_sugerida": "So vale se for transferir >=15k no periodo. Nada transferido — so com 'Transfere' explicito."
+    },
+    {
+      "id": "nubank-ultravioleta-modo-latam-pass-35pct-1a-transf-dez2026",
+      "tipo": "bonus_transferencia",
+      "descricao": "Nubank Ultravioleta: 35% de bonus (25% extra + 10% regular do Modo LATAM Pass) na 1a transferencia automatica ao ativar o Modo LATAM Pass pela 1a vez. 1a transferencia em ate 7 dias apos ativar; milhas bonus em ate 30 dias; nao geram pontos qualificaveis.",
+      "bonus_pct": 35,
+      "e_permanente": false,
+      "valido_ate": "2026-12-20",
+      "fontes": [
+        "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/"
+      ],
+      "confianca": "media — blog de terceiros (passageirodeprimeira.com); pagina oficial LATAM Pass inacessivel (ENOTFOUND). Data 'domingo 20/12/2026' vem da sintese da busca.",
+      "aplicabilidade": "Clara tem saldo Ultravioleta e o Modo LATAM Pass nao esta ativado (ver modo-latam-pass-nubank) — elegivel em principio. Checar no app Nubank.",
+      "detectada_em": "2026-12-15T00:20:00Z",
+      "ja_notificada": false,
+      "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
+      "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara."
     }
   ],
   "expiradas": [
@@ -981,5 +998,12 @@
     "ativas_mantidas": "modo-latam-pass-nubank e missao-latam-pass-transferencias-bancarias-dez2026 (ate 18/12) inalteradas",
     "push": false,
     "fonte": "WebSearch allowed_domains=passageirodeprimeira.com (blog de terceiros, confianca media)"
+  },
+  "nota_ciclo_15_12_monitor_00h20": {
+    "latampass_ofertas": "falhou (WebFetch: getaddrinfo ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
+    "busca_transferencia": "passageirodeprimeira.com: NOVO — Nubank Ultravioleta 35% na 1a transferencia do Modo LATAM Pass ate 20/12/2026 (adicionado em ativas). Livelo/Esfera: so campanhas encerradas. Nenhum bonus >=60% nem prazo <=48h.",
+    "busca_compra_direta": "passageirodeprimeira.com: ultimas campanhas (ate 66%, nov/2026) encerradas e ja registradas; nenhum desconto de compra direta vigente em 15/12.",
+    "missao_transferencias_bancarias": "segue ativa ate 18/12 (ja em ativas).",
+    "push": "nao — nenhum gatilho atingido."
   }
 }
