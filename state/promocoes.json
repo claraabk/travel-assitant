@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-16T06:20:00Z",
+  "ultima_checagem": "2026-12-16T12:15:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -1044,5 +1044,14 @@
   "nota_ultimo_ciclo": "Monitor 16/12 06h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (<60% -> sem push). Livelo/Esfera/Inter: so campanhas encerradas. Sem desconto de compra direta ativo. Expiradas movidas: []. Nenhuma promocao nova; nenhum push.",
   "nota_ciclo_15_12_monitor_18h20": "Monitor 15/12 18h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (abaixo de 60%, prazo >48h -> sem push). Sem desconto de compra direta ativo (ultimo 66%/63% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out; Livelo 25-27% sem data vigente. Nenhuma promocao nova; nenhum push.",
   "nota_ciclo_16_12_monitor_00h20": "Monitor 16/12 00h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (<60% -> sem push). Livelo 25% 'so hoje (16)' aparece nos resultados mas mes nao confirmado (pode ser campanha antiga) e 25% < 60% -> nao registrada como ativa, sem push. Sem desconto de compra direta ativo (ultimo 66% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out. Nenhuma promocao nova; nenhum push.",
-  "nota_ciclo_16_12_monitor_06h20": "Monitor 16/12 06h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (<60% -> sem push). Livelo/Esfera/Inter: so campanhas encerradas. Sem desconto de compra direta ativo. Expiradas movidas: []. Nenhuma promocao nova; nenhum push."
+  "nota_ciclo_16_12_monitor_06h20": "Monitor 16/12 06h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (<60% -> sem push). Livelo/Esfera/Inter: so campanhas encerradas. Sem desconto de compra direta ativo. Expiradas movidas: []. Nenhuma promocao nova; nenhum push.",
+  "nota_ciclo_16_12_dashboard_12h15": {
+    "latampass_ofertas": "falhou (WebFetch ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
+    "latam_pass_mcp": "falhou (Page.wait_for_selector Timeout 20000ms — Akamai)",
+    "busca_transferencia": "passageirodeprimeira.com (blog de terceiros): Nubank Ultravioleta 35% 1a transferencia Modo LATAM Pass ate 20/12 segue ativa (<60%, prazo >48h). Livelo/Esfera 25-27%: so campanhas encerradas.",
+    "busca_compra_direta": "passageirodeprimeira.com: ultima campanha (ate 66% Itau, ate 20/11) encerrada; nenhum desconto de compra direta vigente em 16/12.",
+    "busca_inter": "Inter Loop 25% (so clientes Win, ate 20/11/2026) encerrada; campanha cartoes 25% (ate 29/11) ja em expiradas; nada vigente.",
+    "expiradas_movidas": [],
+    "push": "nao — nenhum gatilho atingido."
+  }
 }
