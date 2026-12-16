@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-15T18:20:00Z",
+  "ultima_checagem": "2026-12-16T00:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -53,7 +53,8 @@
       "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
       "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara.",
       "ultima_confirmacao": "2026-12-15T12:20:00Z",
-      "ultima_verificacao": "2026-12-15T18:20:00Z"
+      "ultima_verificacao": "2026-12-15T18:20:00Z",
+      "ultima_reconfirmacao": "Monitor 16/12 00h20Z: reconfirmada (passageirodeprimeira), valida ate 20/12. 35% < 60% -> sem push."
     }
   ],
   "expiradas": [
@@ -778,6 +779,14 @@
       "pagina_oficial": "ENOTFOUND",
       "fonte": "WebSearch allowed_domains=passageirodeprimeira.com",
       "push": false
+    },
+    {
+      "data": "2026-12-16T00:20:00Z",
+      "transferencia": "Nubank UV 35% 1a transf ate 20/12 (<60%); Livelo 25% data incerta",
+      "compra_direta": "nenhuma campanha ativa",
+      "pagina_oficial": "ENOTFOUND",
+      "fonte": "WebSearch allowed_domains=passageirodeprimeira.com",
+      "push": false
     }
   ],
   "nota_ciclo_19_11_dashboard_12h20": "Dashboard 19/11 12h20: compra direta — Esquenta LATAM Friday 63% (R$25,90) ate 20/11, ja_notificada=true. Transferencia — nenhum bonus LATAM Pass ativo (Livelo/Esfera/Nubank). latampass.latam.com/ofertas ENOTFOUND. Expiradas movidas: 0.",
@@ -1024,6 +1033,7 @@
     "expiradas_movidas": [],
     "push": "nao — nenhum gatilho atingido."
   },
-  "nota_ultimo_ciclo": "Monitor 15/12 18h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (abaixo de 60%, prazo >48h -> sem push). Sem desconto de compra direta ativo (ultimo 66%/63% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out; Livelo 25-27% sem data vigente. Nenhuma promocao nova; nenhum push.",
-  "nota_ciclo_15_12_monitor_18h20": "Monitor 15/12 18h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (abaixo de 60%, prazo >48h -> sem push). Sem desconto de compra direta ativo (ultimo 66%/63% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out; Livelo 25-27% sem data vigente. Nenhuma promocao nova; nenhum push."
+  "nota_ultimo_ciclo": "Monitor 16/12 00h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (<60% -> sem push). Livelo 25% 'so hoje (16)' aparece nos resultados mas mes nao confirmado (pode ser campanha antiga) e 25% < 60% -> nao registrada como ativa, sem push. Sem desconto de compra direta ativo (ultimo 66% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out. Nenhuma promocao nova; nenhum push.",
+  "nota_ciclo_15_12_monitor_18h20": "Monitor 15/12 18h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (abaixo de 60%, prazo >48h -> sem push). Sem desconto de compra direta ativo (ultimo 66%/63% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out; Livelo 25-27% sem data vigente. Nenhuma promocao nova; nenhum push.",
+  "nota_ciclo_16_12_monitor_00h20": "Monitor 16/12 00h20Z: latampass.latam.com/pt_br/ofertas inacessivel (WebFetch ENOTFOUND). 2 WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nubank UV 35% 1a transf ate 20/12 reconfirmada (<60% -> sem push). Livelo 25% 'so hoje (16)' aparece nos resultados mas mes nao confirmado (pode ser campanha antiga) e 25% < 60% -> nao registrada como ativa, sem push. Sem desconto de compra direta ativo (ultimo 66% expirou em nov). Inter Loop 25% expirou 20/11; Esfera 25% expirou out. Nenhuma promocao nova; nenhum push."
 }
