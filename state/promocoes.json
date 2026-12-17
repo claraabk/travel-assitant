@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-17T12:20:00Z",
+  "ultima_checagem": "2026-12-17T18:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -53,8 +53,8 @@
       "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
       "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara.",
       "ultima_confirmacao": "2026-12-15T12:20:00Z",
-      "ultima_verificacao": "2026-12-16T06:20:00Z",
-      "ultima_reconfirmacao": "Monitor 16/12 06h20Z: reconfirmada (passageirodeprimeira), valida ate 20/12. 35% < 60% -> sem push."
+      "ultima_verificacao": "2026-12-17T18:20:00Z",
+      "ultima_reconfirmacao": "Monitor 17/12 18h20Z: reconfirmada (passageirodeprimeira), valida ate 20/12. 35% < 60% -> sem push."
     }
   ],
   "expiradas": [
@@ -1104,5 +1104,6 @@
     "busca_compra_direta": "passageirodeprimeira.com: ultima campanha (ate 66%/63%, ate 20/11) encerrada; nenhum desconto de compra direta vigente em 17/12.",
     "expiradas_movidas": [],
     "push": "nao — nenhum gatilho atingido."
-  }
+  },
+  "nota_monitor_17_12_18h20z": "WebSearch passageirodeprimeira (3 queries: transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop/Prime): nenhuma promo nova. Compra direta: nenhum desconto vigente em dez/2026 (ultima = Esquenta LATAM Friday, expirada 20/11). Livelo/Esfera: sem campanha vigente. Inter Loop->LATAM Pass 25% (so Inter Win c/ conta global) expirou 20/11/2026 — Pedro e Prime, nao se aplicaria. Nubank 35% segue ate 20/12. latampass.latam.com/pt_br/ofertas: ENOTFOUND. Sem push."
 }
