@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-18T12:15:00Z",
+  "ultima_checagem": "2026-12-18T12:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -403,7 +403,7 @@
     "passageirodeprimeira": "compra direta: edicao 'ate 65% Itau / 62% geral, milheiro R$24,50/R$26,60, ate 200k milhas' valida ate sexta (02/10) - ja notificada, expira hoje; transferencia: Livelo/Esfera/Nubank 25-35%, nada >=60%/<=48h",
     "alerta_enviado": false
   },
-  "ultima_checagem_bonus_transferencia": "2026-12-10T12:15:00Z",
+  "ultima_checagem_bonus_transferencia": "2026-12-18T12:20:00Z",
   "checagem_20261003_06h": {
     "fonte": "WebSearch passageirodeprimeira.com (transferencia + compra direta); Inter Loop/Prime sem rota LATAM Pass",
     "resultado": "Compra direta: campanha anterior encerrada 02/10, ja notificada. Transferencia: Nubank 25% ate 04/10 (<60%). Nenhum gatilho de alerta."
@@ -1138,5 +1138,6 @@
     "missao_transferencias_bancarias": "ultimo dia de ativacao hoje 18/12 — segue em ativas hoje; mover para expiradas no proximo ciclo.",
     "expiradas_movidas": [],
     "push": "nao"
-  }
+  },
+  "nota_ciclo_18_12_12h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia): nada novo — Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%); Livelo 27%/25% e Esfera 25% expiradas. WebSearch (compra direta): ultimo desconto achado e o Esquenta LATAM Friday 66%/63% ate sex 20/11/2026 (ja registrado, expirado); nenhum desconto de compra direta ativo em dez/2026. Missao transferencias bancarias +1.500 milhas: ativacao ate hoje 18/12 (ja registrada, sem push). Nenhum gatilho (>=60% c/ prazo <=48h ou compra direta ativa). Sem push."
 }
