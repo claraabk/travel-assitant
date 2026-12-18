@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-18T00:20:00Z",
+  "ultima_checagem": "2026-12-18T06:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -795,6 +795,14 @@
       "pagina_oficial": "ENOTFOUND",
       "fonte": "WebSearch allowed_domains=passageirodeprimeira.com",
       "push": false
+    },
+    {
+      "data": "2026-12-18T06:20:00Z",
+      "transferencia": "Nubank UV 35% 1a transf ate 20/12 (<60%); Livelo/Esfera/Inter so campanhas antigas",
+      "compra_direta": "nenhuma campanha ativa (ultima 66% encerrou em 20/11)",
+      "pagina_oficial": "ENOTFOUND",
+      "fonte": "WebSearch allowed_domains=passageirodeprimeira.com",
+      "push": false
     }
   ],
   "nota_ciclo_19_11_dashboard_12h20": "Dashboard 19/11 12h20: compra direta — Esquenta LATAM Friday 63% (R$25,90) ate 20/11, ja_notificada=true. Transferencia — nenhum bonus LATAM Pass ativo (Livelo/Esfera/Nubank). latampass.latam.com/ofertas ENOTFOUND. Expiradas movidas: 0.",
@@ -1111,6 +1119,14 @@
     "latam_pass_mcp": "falhou (Page.wait_for_selector Timeout 20000ms — Akamai)",
     "busca_transferencia": "passageirodeprimeira.com (blog de terceiros, confianca media): Nubank Ultravioleta 35% 1a transferencia Modo LATAM Pass ate 20/12 segue ativa (<60%, nao gatilho). Livelo/Esfera/Inter Loop: so campanhas encerradas.",
     "busca_compra_direta": "passageirodeprimeira.com: nenhum desconto vigente em dez/2026 (ultimo: ate 66%/63%, expirado 20/11/2026).",
+    "push": "nao"
+  },
+  "nota_ciclo_18_12_monitor_06h20": {
+    "latampass_ofertas": "falhou (WebFetch ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
+    "latam_pass_mcp": "falhou (Page.wait_for_selector Timeout 20000ms — Akamai)",
+    "busca_transferencia": "passageirodeprimeira.com (blog de terceiros, confianca media): Nubank Ultravioleta 35% 1a transferencia Modo LATAM Pass ate 20/12 segue ativa (<60%, nao gatilho). Livelo 27%/25%, Esfera 25%, Inter Loop 25%: so campanhas encerradas.",
+    "busca_compra_direta": "passageirodeprimeira.com: nenhum desconto vigente em dez/2026 (ultimo: ate 66%/63%, expirado 20/11/2026).",
+    "missao_transferencias_bancarias": "ativacao vence hoje 18/12 (ja registrada; nao e gatilho de push)",
     "push": "nao"
   }
 }
