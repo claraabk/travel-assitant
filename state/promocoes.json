@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-18T12:20:00Z",
+  "ultima_checagem": "2026-12-18T18:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -1139,5 +1139,6 @@
     "expiradas_movidas": [],
     "push": "nao"
   },
-  "nota_ciclo_18_12_12h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia): nada novo — Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%); Livelo 27%/25% e Esfera 25% expiradas. WebSearch (compra direta): ultimo desconto achado e o Esquenta LATAM Friday 66%/63% ate sex 20/11/2026 (ja registrado, expirado); nenhum desconto de compra direta ativo em dez/2026. Missao transferencias bancarias +1.500 milhas: ativacao ate hoje 18/12 (ja registrada, sem push). Nenhum gatilho (>=60% c/ prazo <=48h ou compra direta ativa). Sem push."
+  "nota_ciclo_18_12_12h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia): nada novo — Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%); Livelo 27%/25% e Esfera 25% expiradas. WebSearch (compra direta): ultimo desconto achado e o Esquenta LATAM Friday 66%/63% ate sex 20/11/2026 (ja registrado, expirado); nenhum desconto de compra direta ativo em dez/2026. Missao transferencias bancarias +1.500 milhas: ativacao ate hoje 18/12 (ja registrada, sem push). Nenhum gatilho (>=60% c/ prazo <=48h ou compra direta ativa). Sem push.",
+  "nota_ciclo_18_12_18h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia): nada novo — Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%); Livelo 27%/25%, Esfera 25% e Inter Loop 25% (ate 20/11) expiradas. WebSearch (compra direta): ultimo desconto achado segue o 66%/63% ate 20/11/2026 (expirado); nenhum desconto de compra direta ativo em dez/2026. Missao transferencias bancarias +1.500 milhas: ativacao ate hoje 18/12 (ja registrada). Nenhum gatilho. Sem push."
 }
