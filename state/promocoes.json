@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-18T06:20:00Z",
+  "ultima_checagem": "2026-12-18T12:15:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -1127,6 +1127,16 @@
     "busca_transferencia": "passageirodeprimeira.com (blog de terceiros, confianca media): Nubank Ultravioleta 35% 1a transferencia Modo LATAM Pass ate 20/12 segue ativa (<60%, nao gatilho). Livelo 27%/25%, Esfera 25%, Inter Loop 25%: so campanhas encerradas.",
     "busca_compra_direta": "passageirodeprimeira.com: nenhum desconto vigente em dez/2026 (ultimo: ate 66%/63%, expirado 20/11/2026).",
     "missao_transferencias_bancarias": "ativacao vence hoje 18/12 (ja registrada; nao e gatilho de push)",
+    "push": "nao"
+  },
+  "nota_ciclo_18_12_dashboard_12h15": {
+    "latampass_ofertas": "falhou (WebFetch ENOTFOUND latampass.latam.com — EGRESS_BLOCKED)",
+    "latam_pass_mcp": "falhou (Page.wait_for_selector Timeout 20000ms — Akamai)",
+    "busca_transferencia": "passageirodeprimeira.com (blog de terceiros, confianca media): Nubank Ultravioleta 35% 1a transferencia Modo LATAM Pass ate 20/12 segue ativa (<60%, nao gatilho). Livelo 25-27%, Esfera 25%: so campanhas encerradas.",
+    "busca_inter_loop": "Inter Loop 25% (clientes Win, ate 20/11/2026) encerrada; nada vigente.",
+    "busca_compra_direta": "passageirodeprimeira.com: nenhum desconto vigente em dez/2026 (ultimo: ate 66%/63%, encerrado 20/11/2026).",
+    "missao_transferencias_bancarias": "ultimo dia de ativacao hoje 18/12 — segue em ativas hoje; mover para expiradas no proximo ciclo.",
+    "expiradas_movidas": [],
     "push": "nao"
   }
 }
