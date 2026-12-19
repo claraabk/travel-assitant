@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-19T12:20:00Z",
+  "ultima_checagem": "2026-12-19T18:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -1166,6 +1166,13 @@
     "latampass_ofertas": "falhou (ENOTFOUND/EGRESS_BLOCKED)",
     "latam_pass_mcp": "falhou (timeout Akamai)",
     "busca_transferencia": "passageirodeprimeira.com (blog, confianca media): Nubank Ultravioleta 35% 1a transf Modo LATAM Pass segue ate 20/12 (<60%, sem gatilho); Livelo 27%/25%, Esfera 25%, Nubank Croma 35% sem data vigente (campanhas antigas).",
+    "busca_compra_direta": "nenhum desconto vigente em dez/2026 (ultimo ate 66%/63% ate 20/11, encerrado).",
+    "push": "nao"
+  },
+  "nota_ciclo_19_12_18h20z_monitor": {
+    "latampass_ofertas": "falhou (ENOTFOUND/EGRESS_BLOCKED)",
+    "latam_pass_mcp": "falhou (timeout Akamai)",
+    "busca_transferencia": "passageirodeprimeira.com (blog, confianca media): Nubank Ultravioleta 35% 1a transf Modo LATAM Pass segue ate 20/12 (<60%, sem gatilho); Livelo 27%/25%, Esfera 25% so campanhas antigas; Inter sem oferta.",
     "busca_compra_direta": "nenhum desconto vigente em dez/2026 (ultimo ate 66%/63% ate 20/11, encerrado).",
     "push": "nao"
   }
