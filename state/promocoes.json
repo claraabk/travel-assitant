@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-19T00:20:00Z",
+  "ultima_checagem": "2026-12-19T06:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -19,24 +19,6 @@
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta."
     },
     {
-      "id": "missao-latam-pass-transferencias-bancarias-dez2026",
-      "tipo": "missao_bonus_fixo",
-      "descricao": "Missao LATAM Pass: +1.500 milhas ao acumular >=15.000 milhas via transferencias bancarias (bancos podem ser somados) em ate 30 dias apos ativar a missao no app (secao Missoes). Ativacao ate 18/12/2026; so contam transferencias feitas depois de ativar. Pessoal por CPF.",
-      "bonus_milhas": 1500,
-      "minimo_milhas_transferidas": 15000,
-      "e_permanente": false,
-      "valido_ate": "2026-12-18",
-      "fontes": [
-        "https://passageirodeprimeira.com/missao-latam-pass-ganhe-1-500-milhas-extras-realizar-transferencias-bancarias/"
-      ],
-      "confianca": "media — blog de terceiros (passageirodeprimeira.com); pagina oficial LATAM Pass inacessivel (ENOTFOUND).",
-      "aplicabilidade": "Clara tem 7.667 pts Ultravioleta (< 15.000) — so atinge a meta somando outro saldo bancario; Pedro (Inter) sem rota confirmada para LATAM Pass.",
-      "detectada_em": "2026-11-30T12:15:00Z",
-      "ja_notificada": false,
-      "motivo_sem_push": "Bonus fixo pequeno, nao e bonus >=60% nem desconto de compra direta. Fica so no dashboard.",
-      "acao_sugerida": "So vale se for transferir >=15k no periodo. Nada transferido — so com 'Transfere' explicito."
-    },
-    {
       "id": "nubank-ultravioleta-modo-latam-pass-35pct-1a-transf-dez2026",
       "tipo": "bonus_transferencia",
       "descricao": "Nubank Ultravioleta: 35% de bonus (25% extra + 10% regular do Modo LATAM Pass) na 1a transferencia automatica ao ativar o Modo LATAM Pass pela 1a vez. 1a transferencia em ate 7 dias apos ativar; milhas bonus em ate 30 dias; nao geram pontos qualificaveis.",
@@ -53,7 +35,7 @@
       "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
       "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara.",
       "ultima_confirmacao": "2026-12-15T12:20:00Z",
-      "ultima_verificacao": "2026-12-17T18:20:00Z",
+      "ultima_verificacao": "2026-12-19T06:20:00Z",
       "ultima_reconfirmacao": "Monitor 17/12 18h20Z: reconfirmada (passageirodeprimeira), valida ate 20/12. 35% < 60% -> sem push."
     }
   ],
@@ -389,6 +371,25 @@
       "reconfirmacao_28_11_12h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29). Sem extensao/aumento; <60% -> sem push. Inter Loop nao confirmado na lista.",
       "reconfirmacao_29_11_06h20": "passageirodeprimeira.com segue citando 25% + 1.000 milhas ate domingo (29/11, hoje). Ultimo dia; <60% -> sem push. Mover para expiradas no proximo ciclo apos 29/11.",
       "movida_para_expiradas_em": "2026-11-30T00:20:00Z"
+    },
+    {
+      "id": "missao-latam-pass-transferencias-bancarias-dez2026",
+      "tipo": "missao_bonus_fixo",
+      "descricao": "Missao LATAM Pass: +1.500 milhas ao acumular >=15.000 milhas via transferencias bancarias (bancos podem ser somados) em ate 30 dias apos ativar a missao no app (secao Missoes). Ativacao ate 18/12/2026; so contam transferencias feitas depois de ativar. Pessoal por CPF.",
+      "bonus_milhas": 1500,
+      "minimo_milhas_transferidas": 15000,
+      "e_permanente": false,
+      "valido_ate": "2026-12-18",
+      "fontes": [
+        "https://passageirodeprimeira.com/missao-latam-pass-ganhe-1-500-milhas-extras-realizar-transferencias-bancarias/"
+      ],
+      "confianca": "media — blog de terceiros (passageirodeprimeira.com); pagina oficial LATAM Pass inacessivel (ENOTFOUND).",
+      "aplicabilidade": "Clara tem 7.667 pts Ultravioleta (< 15.000) — so atinge a meta somando outro saldo bancario; Pedro (Inter) sem rota confirmada para LATAM Pass.",
+      "detectada_em": "2026-11-30T12:15:00Z",
+      "ja_notificada": false,
+      "motivo_sem_push": "Bonus fixo pequeno, nao e bonus >=60% nem desconto de compra direta. Fica so no dashboard.",
+      "acao_sugerida": "So vale se for transferir >=15k no periodo. Nada transferido — so com 'Transfere' explicito.",
+      "movida_para_expiradas_em": "2026-12-19T06:20:00Z"
     }
   ],
   "checagem_20261001_21h": {
@@ -1141,5 +1142,6 @@
   },
   "nota_ciclo_18_12_12h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia): nada novo — Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%); Livelo 27%/25% e Esfera 25% expiradas. WebSearch (compra direta): ultimo desconto achado e o Esquenta LATAM Friday 66%/63% ate sex 20/11/2026 (ja registrado, expirado); nenhum desconto de compra direta ativo em dez/2026. Missao transferencias bancarias +1.500 milhas: ativacao ate hoje 18/12 (ja registrada, sem push). Nenhum gatilho (>=60% c/ prazo <=48h ou compra direta ativa). Sem push.",
   "nota_ciclo_18_12_18h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia): nada novo — Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%); Livelo 27%/25%, Esfera 25% e Inter Loop 25% (ate 20/11) expiradas. WebSearch (compra direta): ultimo desconto achado segue o 66%/63% ate 20/11/2026 (expirado); nenhum desconto de compra direta ativo em dez/2026. Missao transferencias bancarias +1.500 milhas: ativacao ate hoje 18/12 (ja registrada). Nenhum gatilho. Sem push.",
-  "nota_ciclo_19_12_00h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia): nada novo — Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%, sem gatilho); Livelo 27%/25%, Esfera 25%, Inter Loop 25% expiradas. WebSearch (compra direta): nenhum desconto ativo em dez/2026 (ultimo 66%/63% ate 20/11, expirado). Missao transferencias bancarias +1.500 milhas: prazo de ativacao era 18/12 (encerrado). Nenhum gatilho. Sem push."
+  "nota_ciclo_19_12_00h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia): nada novo — Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%, sem gatilho); Livelo 27%/25%, Esfera 25%, Inter Loop 25% expiradas. WebSearch (compra direta): nenhum desconto ativo em dez/2026 (ultimo 66%/63% ate 20/11, expirado). Missao transferencias bancarias +1.500 milhas: prazo de ativacao era 18/12 (encerrado). Nenhum gatilho. Sem push.",
+  "nota_ciclo_19_12_06h20z_monitor": "latampass.latam.com/pt_br/ofertas: ENOTFOUND/EGRESS_BLOCKED. Latam-PASS MCP: timeout Akamai. WebSearch passageirodeprimeira.com (transferencia Livelo/Esfera/Nubank): Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass segue ate 20/12 (ja registrada, <60%, sem gatilho); Livelo 27%/25%, Esfera 25% sem data vigente. WebSearch (compra direta): nenhum desconto ativo em dez/2026 (ultimo 66%/63% ate 20/11, expirado). WebSearch (Inter Loop): 25% ate 20/11/2026, expirada (e Inter nao transfere p/ LATAM Pass fora de campanha). Missao transferencias bancarias (valido_ate 18/12) movida para expiradas. Nenhum gatilho. Sem push."
 }
