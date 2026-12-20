@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-20T00:20:00Z",
+  "ultima_checagem": "2026-12-20T06:20:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -1176,5 +1176,6 @@
     "busca_compra_direta": "nenhum desconto vigente em dez/2026 (ultimo ate 66%/63% ate 20/11, encerrado).",
     "push": "nao"
   },
-  "nota_monitor_20_12_00h20z": "Monitor 20/12 00h20Z: 3 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop). Unica ativa: Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass (ate 20/12, <60%). Nenhum desconto de compra direta ativo em dez/2026 (ultimo: Esquenta LATAM Friday, encerrado 20/11). Nenhuma promo Livelo/Esfera/Inter vigente. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push."
+  "nota_monitor_20_12_00h20z": "Monitor 20/12 00h20Z: 3 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop). Unica ativa: Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass (ate 20/12, <60%). Nenhum desconto de compra direta ativo em dez/2026 (ultimo: Esquenta LATAM Friday, encerrado 20/11). Nenhuma promo Livelo/Esfera/Inter vigente. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push.",
+  "nota_monitor_20_12_06h20z": "Monitor 20/12 06h20Z: 2 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Unica ativa: Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass (ultimo dia 20/12, <60% -> sem gatilho). Nenhum desconto de compra direta ativo em dez/2026 (ultimo ate 66% era Itau/Clube, encerrado em nov). Nenhuma promo Livelo/Esfera/Inter vigente. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push."
 }
