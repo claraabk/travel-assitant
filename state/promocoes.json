@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-20T18:18:00Z",
+  "ultima_checagem": "2026-12-21T00:18:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,27 +17,7 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta.",
-      "ultima_verificacao": "2026-12-19T12:15:00Z"
-    },
-    {
-      "id": "nubank-ultravioleta-modo-latam-pass-35pct-1a-transf-dez2026",
-      "tipo": "bonus_transferencia",
-      "descricao": "Nubank Ultravioleta: 35% de bonus (25% extra + 10% regular do Modo LATAM Pass) na 1a transferencia automatica ao ativar o Modo LATAM Pass pela 1a vez. 1a transferencia em ate 7 dias apos ativar; milhas bonus em ate 30 dias; nao geram pontos qualificaveis.",
-      "bonus_pct": 35,
-      "e_permanente": false,
-      "valido_ate": "2026-12-20",
-      "fontes": [
-        "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/"
-      ],
-      "confianca": "media — blog de terceiros (passageirodeprimeira.com); pagina oficial LATAM Pass inacessivel (ENOTFOUND). Data 'domingo 20/12/2026' vem da sintese da busca.",
-      "aplicabilidade": "Clara tem saldo Ultravioleta e o Modo LATAM Pass nao esta ativado (ver modo-latam-pass-nubank) — elegivel em principio. Checar no app Nubank.",
-      "detectada_em": "2026-12-15T00:20:00Z",
-      "ja_notificada": false,
-      "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
-      "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara.",
-      "ultima_confirmacao": "2026-12-15T12:20:00Z",
-      "ultima_verificacao": "2026-12-20T12:15:00Z",
-      "ultima_reconfirmacao": "Dashboard 20/12 12h15Z: reconfirmada (passageirodeprimeira), valida ate HOJE 20/12 (ultimo dia). 35% < 60% -> sem push. Mover para expiradas no proximo ciclo (21/12)."
+      "ultima_verificacao": "2026-12-21T00:18:00Z"
     }
   ],
   "expiradas": [
@@ -391,6 +371,29 @@
       "motivo_sem_push": "Bonus fixo pequeno, nao e bonus >=60% nem desconto de compra direta. Fica so no dashboard.",
       "acao_sugerida": "So vale se for transferir >=15k no periodo. Nada transferido — so com 'Transfere' explicito.",
       "movida_para_expiradas_em": "2026-12-19T06:20:00Z"
+    },
+    {
+      "id": "nubank-ultravioleta-modo-latam-pass-35pct-1a-transf-dez2026",
+      "tipo": "bonus_transferencia",
+      "descricao": "Nubank Ultravioleta: 35% de bonus (25% extra + 10% regular do Modo LATAM Pass) na 1a transferencia automatica ao ativar o Modo LATAM Pass pela 1a vez. 1a transferencia em ate 7 dias apos ativar; milhas bonus em ate 30 dias; nao geram pontos qualificaveis.",
+      "bonus_pct": 35,
+      "e_permanente": false,
+      "valido_ate": "2026-12-20",
+      "fontes": [
+        "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/"
+      ],
+      "confianca": "media — blog de terceiros (passageirodeprimeira.com); pagina oficial LATAM Pass inacessivel (ENOTFOUND). Data 'domingo 20/12/2026' vem da sintese da busca.",
+      "aplicabilidade": "Clara tem saldo Ultravioleta e o Modo LATAM Pass nao esta ativado (ver modo-latam-pass-nubank) — elegivel em principio. Checar no app Nubank.",
+      "detectada_em": "2026-12-15T00:20:00Z",
+      "ja_notificada": false,
+      "motivo_sem_push": "35% < 60% e prazo > 48h (expira 20/12); nao e desconto de compra direta. Fica so no dashboard.",
+      "acao_sugerida": "Se for ativar o Modo LATAM Pass, fazer ate 20/12 para pegar 35% em vez de 10%. Nada ativado/transferido — so com 'Transfere' explicito da Clara.",
+      "ultima_confirmacao": "2026-12-15T12:20:00Z",
+      "ultima_verificacao": "2026-12-21T00:18:00Z",
+      "ultima_reconfirmacao": "Dashboard 20/12 12h15Z: reconfirmada (passageirodeprimeira), valida ate HOJE 20/12 (ultimo dia). 35% < 60% -> sem push. Mover para expiradas no proximo ciclo (21/12).",
+      "status": "expirada",
+      "expirada_em": "2026-12-20",
+      "nota_expiracao": "Monitor 21/12 00h18Z: valida ate 20/12/2026 (passageirodeprimeira) — movida para expiradas. Nunca notificada (35% < 60%)."
     }
   ],
   "checagem_20261001_21h": {
@@ -1180,5 +1183,6 @@
   "nota_monitor_20_12_06h20z": "Monitor 20/12 06h20Z: 2 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Unica ativa: Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass (ultimo dia 20/12, <60% -> sem gatilho). Nenhum desconto de compra direta ativo em dez/2026 (ultimo ate 66% era Itau/Clube, encerrado em nov). Nenhuma promo Livelo/Esfera/Inter vigente. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push.",
   "nota_dashboard_20_12_12h15z": "Dashboard 20/12 12h15Z: 3 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop). Unica ativa nao-permanente: Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass (ultimo dia 20/12, <60%). Nenhum desconto de compra direta ativo em dez/2026 (ultimo ate 66% Itau / 63% LATAM Pass-Clube encerrou 20/11). Inter Loop 25% (so Win) encerrou 20/11, sem nova edicao. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push.",
   "nota_monitor_20_12_12h18z": "Monitor 20/12 12h18Z: 2 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Unica ativa nao-permanente: Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass (ultimo dia 20/12, <60% -> sem gatilho). Nenhum desconto de compra direta vigente em dez/2026 (ultimo ate 66% encerrou 20/11). Nenhuma promo Livelo/Esfera/Inter vigente. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push.",
-  "nota_monitor_20_12_18h18z": "Monitor 20/12 18h18Z: 2 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Unica ativa nao-permanente: Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass (ultimo dia 20/12, <60% -> sem gatilho). Nenhum desconto de compra direta vigente em dez/2026 (ultimo ate 66%/63% encerrou ~20/11). Nenhuma promo Livelo/Esfera/Inter vigente. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push."
+  "nota_monitor_20_12_18h18z": "Monitor 20/12 18h18Z: 2 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Unica ativa nao-permanente: Nubank Ultravioleta 35% 1a transf. Modo LATAM Pass (ultimo dia 20/12, <60% -> sem gatilho). Nenhum desconto de compra direta vigente em dez/2026 (ultimo ate 66%/63% encerrou ~20/11). Nenhuma promo Livelo/Esfera/Inter vigente. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push.",
+  "nota_monitor_21_12_00h18z": "Monitor 21/12 00h18Z: 2 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank; compra direta). Nubank Ultravioleta 35% 1a transf. expirou 20/12 -> movida para expiradas. Nenhum bonus de transferencia vigente para LATAM Pass; nenhum desconto de compra direta vigente em dez/2026 (ultimo ate 66%/63% encerrou ~20/11). Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push."
 }
