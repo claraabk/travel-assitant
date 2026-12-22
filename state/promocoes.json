@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-22T12:15:00Z",
+  "ultima_checagem": "2026-12-22T12:18:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,7 +17,7 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta.",
-      "ultima_verificacao": "2026-12-22T12:15:00Z"
+      "ultima_verificacao": "2026-12-22T12:18:00Z"
     }
   ],
   "expiradas": [
@@ -1191,5 +1191,6 @@
   "nota_monitor_21_12_18h18z": "Monitor 21/12 18h18Z: 3 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta; Inter Loop). Nenhum bonus de transferencia vigente para LATAM Pass (Nubank 35% 1a transf. expirou 20/12; Inter Loop 25% expirou 20/11; Livelo/Esfera so historico). Nenhum desconto de compra direta vigente em dez/2026 (ultimo ate 66% encerrou ~20/11). Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_22_12_00h18z": "Monitor 22/12 00h18Z: 2 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nenhum bonus de transferencia vigente para LATAM Pass (Nubank 35% 1a transf. expirou 20/12; Livelo/Esfera so historico). Nenhum desconto de compra direta vigente em dez/2026 (ultimo ate 66% encerrou ~20/11). Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_22_12_06h18z": "Monitor 22/12 06h18Z: 2 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta). Nenhum bonus de transferencia vigente para LATAM Pass (Nubank 35% 1a transf. expirou 20/12; Livelo 25-27%/Esfera 25% so historico). Nenhum desconto de compra direta vigente em dez/2026 (ultimo ate 66% encerrou ~20/11). Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
-  "nota_dashboard_22_12_12h15z": "Dashboard 22/12 12h15Z: 3 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop). Nenhum bonus de transferencia vigente para LATAM Pass (Nubank 35% 1a transf. expirou 20/12; Inter Loop 25% so clientes Win, expirou 20/11; Livelo/Esfera so historico). Nenhum desconto de compra direta vigente encontrado em dez/2026 (ultimo ate 66% encerrou ~20/11). Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push."
+  "nota_dashboard_22_12_12h15z": "Dashboard 22/12 12h15Z: 3 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank; compra direta; Inter Loop). Nenhum bonus de transferencia vigente para LATAM Pass (Nubank 35% 1a transf. expirou 20/12; Inter Loop 25% so clientes Win, expirou 20/11; Livelo/Esfera so historico). Nenhum desconto de compra direta vigente encontrado em dez/2026 (ultimo ate 66% encerrou ~20/11). Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
+  "nota_monitor_22_12_12h18z": "Monitor 22/12 12h18Z: 3 buscas passageirodeprimeira (transferencia Livelo/Esfera/Nubank/Inter; compra direta; Inter Loop). Nenhum bonus de transferencia vigente para LATAM Pass (Nubank 35% 1a transf. expirou 20/12; Inter Loop 25% so clientes Win, expirou 20/11; Livelo/Esfera so historico). Nenhum desconto de compra direta vigente encontrado em dez/2026 (ultimo ate 66% encerrou ~20/11). Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push."
 }
