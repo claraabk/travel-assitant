@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-24T06:18:00Z",
+  "ultima_checagem": "2026-12-24T12:08:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,7 +17,7 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta.",
-      "ultima_verificacao": "2026-12-24T06:18:00Z"
+      "ultima_verificacao": "2026-12-24T12:08:00Z"
     }
   ],
   "expiradas": [
@@ -1202,5 +1202,6 @@
   "nota_ciclo_23_12_monitor_12h18z": "Monitor 23/12 12h18Z: WebSearch passageirodeprimeira (transferencia, compra direta, Inter). Transferencia: so Nubank 35% (ultimo dia 23/12); Livelo 27% e a edicao de nov ja expirada (24/11). Compra direta: nenhuma promocao vigente confirmada (ate 66% foi edicao anterior, encerrada). Inter Loop 25% (so clientes Win) expirou 20/11. Sem push.",
   "nota_ciclo_23_12_monitor_18h18z": "Monitor 23/12 18h18Z: 4 buscas passageirodeprimeira (transferencia; compra direta; Nubank; Inter Loop). Transferencia: so Nubank 35% (ultimo dia 23/12), <60%. Livelo/Esfera/PicPay so edicoes encerradas; Inter Loop 25% (clientes Win) expirou 20/11. Compra direta: nenhuma promocao vigente encontrada (ate 66% encerrou 20/11). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_24_12_00h18z": "Monitor 24/12 00h18Z: 4 buscas passageirodeprimeira (transferencia; compra direta; Inter Loop; Nubank). Transferencia: so Nubank 35%, encerra 23h59 de 23/12 (horario do Brasil), <60%. Livelo/Esfera so edicoes encerradas; Inter Loop 25% expirou 20/11. Compra direta: nenhuma promocao vigente encontrada (ate 66% encerrou 20/11). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
-  "nota_monitor_24_12_06h18z": "Monitor 24/12 06h18Z: 4 buscas passageirodeprimeira (transferencia; compra direta; Inter Loop; Nubank/Natal). Transferencia: Nubank 35% encerrou 23/12, movida para expiradas; Livelo 27% cita prazo '24', mas artigo tem cerca de 1 mes (provavel 24/11), tratado como encerrado; Esfera so edicoes encerradas; Inter Loop 25% expirou 20/11. Compra direta: nenhuma promocao vigente encontrada (ate 66% encerrou 20/11). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push."
+  "nota_monitor_24_12_06h18z": "Monitor 24/12 06h18Z: 4 buscas passageirodeprimeira (transferencia; compra direta; Inter Loop; Nubank/Natal). Transferencia: Nubank 35% encerrou 23/12, movida para expiradas; Livelo 27% cita prazo '24', mas artigo tem cerca de 1 mes (provavel 24/11), tratado como encerrado; Esfera so edicoes encerradas; Inter Loop 25% expirou 20/11. Compra direta: nenhuma promocao vigente encontrada (ate 66% encerrou 20/11). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
+  "nota_dashboard_24_12_12h08z": "Dashboard 24/12 12h08Z: 4 buscas (3 em passageirodeprimeira: transferencia, compra direta, Inter Loop; 1 aberta sobre compra de milhas no Natal). Nubank 35% encerrada em 23/12; Livelo/Esfera so edicoes encerradas; Inter Loop 25% (clientes Win) expirou 20/11. Compra direta: nenhum desconto vigente encontrado (ultimo, 66% Itau / 63% demais, encerrou 20/11). Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blogs de terceiros, confianca media. Sem push."
 }
