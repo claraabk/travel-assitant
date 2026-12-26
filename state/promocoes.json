@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-26T06:18:00Z",
+  "ultima_checagem": "2026-12-26T12:08:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,7 +17,27 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta.",
-      "ultima_verificacao": "2026-12-26T06:18:00Z"
+      "ultima_verificacao": "2026-12-26T12:08:00Z"
+    },
+    {
+      "id": "livelo-pontos-dinheiro-latam-pass-clube-livelo",
+      "tipo": "transferencia_pontos_mais_dinheiro",
+      "programa_origem": "Livelo",
+      "descricao": "Livelo -> LATAM Pass na modalidade pontos + dinheiro, com desconto para assinantes do Clube Livelo: cerca de R$ 29/milheiro no Pix fora de campanha de bonus (R$ 23,55 com o bonus de 27%, encerrado em 24/11). Exige ter na Livelo ao menos 1% dos pontos transferidos; transferencia minima citada de 12.000 pontos.",
+      "bonus_pct": null,
+      "cpm_estimado_brl": 29.0,
+      "e_permanente": true,
+      "valido_ate": null,
+      "fontes": [
+        "https://passageirodeprimeira.com/milheiro-latam-a-partir-de-r-2355-transfira-pontos-livelo-para-o-latam-pass-usando-pontos-dinheiro/",
+        "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-latam-livelo-nov26"
+      ],
+      "confianca": "media/baixa — blogs de terceiros, materia de nov/2026: desconto do Clube Livelo descrito como por tempo indeterminado/sem data de termino divulgada. CPM vigente hoje nao confirmado na Livelo; mensalidade do Clube nao incluida; teto por CPF nao verificado.",
+      "elegibilidade": "incerta — Clara e Pedro nao tem Clube Livelo registrado em state/perfil.json; checar no site da Livelo logada.",
+      "ja_notificada": false,
+      "nota_alerta": "Nao e gatilho de push: nao e desconto na compra direta LATAM Pass nem bonus >=60% com prazo curto.",
+      "identificada_em": "2026-12-26T12:08:00Z",
+      "ultima_verificacao": "2026-12-26T12:08:00Z"
     }
   ],
   "expiradas": [
@@ -1212,5 +1232,6 @@
   "nota_monitor_25_12_12h18z": "Monitor 25/12 12h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente confirmada (Nubank 35%: prazo citado nesta busca 20/12, em ciclos anteriores 23/12, encerrada em ambos os casos; Livelo 25-27% so edicoes encerradas; Esfera 25% 'ate sexta (25)' tem data ambigua, ciclo 06h18Z avaliou como edicao de 25/09, nao confirmada para hoje; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou em novembro). Milhas em dobro em compras internacionais 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_25_12_18h18z": "Monitor 25/12 18h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente confirmada (Nubank 35% encerrou 20/12 ou 23/12 conforme a versao do artigo; Livelo 25-27% e Esfera 25% indicadas como edicoes de setembro, encerradas; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Milhas em dobro em compras internacionais 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_26_12_00h18z": "Monitor 26/12 00h18Z: 4 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop; fim de ano). Transferencia: nenhuma vigente confirmada (Nubank 35% encerrou 20/12; Livelo 25-27% e Esfera 25% sao edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta LATAM Pass: nenhum desconto vigente encontrado (ultimo, ate 66%, e a edicao de novembro, encerrada 20/11). Retrospectiva 2026 cita compra de pontos LIVELO em dezembro (55% + 10% bonus, milheiro a partir de R$ 28,06): nao e compra direta de milhas LATAM Pass e a validade nao foi confirmada, so registro. Milhas em dobro 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
-  "nota_monitor_26_12_06h18z": "Monitor 26/12 06h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente confirmada (Nubank 35%: busca cita prazo 20/12, encerrada; Livelo 25-27% e Esfera 25% sao edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, e a edicao de novembro, encerrada 20/11). Milhas em dobro em compras internacionais 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push."
+  "nota_monitor_26_12_06h18z": "Monitor 26/12 06h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente confirmada (Nubank 35%: busca cita prazo 20/12, encerrada; Livelo 25-27% e Esfera 25% sao edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, e a edicao de novembro, encerrada 20/11). Milhas em dobro em compras internacionais 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. Ativa so a conversao permanente Modo LATAM Pass (10%). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
+  "nota_dashboard_26_12_12h08z": "Dashboard 26/12 12h08Z: buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop; Livelo 27%; Livelo pontos + dinheiro) + 1 busca aberta. Bonus de transferencia: nenhum vigente confirmado (Nubank 35% encerrou 20/12; Livelo 27% encerrou 24/11; Esfera 25% edicao anterior; Inter Loop 25%, clientes Win, expirou 20/11), todos <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Novo registro ativo: Livelo pontos + dinheiro (Clube Livelo, ~R$ 29/milheiro, sem prazo divulgado, a confirmar). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push."
 }
