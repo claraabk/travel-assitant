@@ -11,15 +11,15 @@
   "email_diario": false,
   "latam_miles_price_tool_status": {
     "ultimo_sucesso": null,
-    "ultima_tentativa": "2026-12-26T00:18:00Z",
-    "tentativas_consecutivas_falhas": 575,
-    "ultimo_erro": "Latam-PASS MCP: Page.wait_for_selector Timeout 20000ms (input[name=\"radio-values\"] nao visivel — bloqueio Akamai provavel) (Monitor 26/12 00h18Z); state/latam_miles_price.json inexistente",
+    "ultima_tentativa": "2026-12-26T06:18:00Z",
+    "tentativas_consecutivas_falhas": 576,
+    "ultimo_erro": "Latam-PASS MCP: Page.wait_for_selector Timeout 20000ms (input[name=\"radio-values\"] nao visivel — bloqueio Akamai provavel) (Monitor 26/12 06h18Z); state/latam_miles_price.json inexistente",
     "fonte_alternativa_local": "state/latam_miles_price.json — escrito por scraper local da Clara (cron na máquina dela), o agente só lê, nunca chama o site diretamente enquanto o bloqueio persistir. Schema e setup do cron documentados em docs/scraper-local-setup.md. Válido só se atualizado_em for das últimas 24h, senão tratar como indisponível.",
-    "fonte_alternativa_local_status_neste_ciclo": "state/latam_miles_price.json inexistente (Monitor 26/12 00h18Z) — sem preco de compra direta neste ciclo, nada inventado."
+    "fonte_alternativa_local_status_neste_ciclo": "state/latam_miles_price.json inexistente (Monitor 26/12 06h18Z) — sem preco de compra direta neste ciclo, nada inventado."
   },
   "fli_connector_status_ciclo_atual": {
-    "ultima_tentativa": "2026-12-26T00:18:00Z",
-    "resultado": "Monitor 26/12 00h18Z: fli respondeu sem erro mas com 0 resultados (search_dates jun/2027, 6 trechos, LA, 2 pax); usado Kiwi (select_airlines=LA, adults=2, BRL) com 9 buscas one-way, todas com sucesso."
+    "ultima_tentativa": "2026-12-26T06:18:00Z",
+    "resultado": "Monitor 26/12 06h18Z: fli respondeu sem erro mas com 0 resultados (search_dates REC-LIM jun/2027, LA, 2 pax); usado Kiwi (select_airlines=LA, adults=2, BRL) com 9 buscas one-way, todas com sucesso."
   },
   "roteiro": {
     "fixo": false,
