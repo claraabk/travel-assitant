@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-28T06:18:00Z",
+  "ultima_checagem": "2026-12-28T12:08:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,7 +17,7 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta.",
-      "ultima_verificacao": "2026-12-28T06:18:00Z"
+      "ultima_verificacao": "2026-12-28T12:08:00Z"
     },
     {
       "id": "livelo-pontos-dinheiro-latam-pass-clube-livelo",
@@ -37,8 +37,9 @@
       "ja_notificada": false,
       "nota_alerta": "Nao e gatilho de push: nao e desconto na compra direta LATAM Pass nem bonus >=60% com prazo curto.",
       "identificada_em": "2026-12-26T12:08:00Z",
-      "ultima_verificacao": "2026-12-27T12:08:00Z",
-      "obs_27_12": "Busca 27/12: materias ainda no ar, mas sem confirmacao de que a condicao esteja vigente hoje. Mantida como \"preco a confirmar\"."
+      "ultima_verificacao": "2026-12-28T12:08:00Z",
+      "obs_27_12": "Busca 27/12: materias ainda no ar, mas sem confirmacao de que a condicao esteja vigente hoje. Mantida como \"preco a confirmar\".",
+      "obs_28_12": "Busca 28/12: nenhuma materia de dezembro sobre Livelo pontos + dinheiro; preco e vigencia seguem sem confirmacao."
     }
   ],
   "expiradas": [
@@ -1243,5 +1244,6 @@
   "nota_monitor_27_12_12h18z": "Monitor 27/12 12h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente confirmada (Nubank 35% encerrado; Livelo 25-27% e Esfera 25% edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Milhas em dobro 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_27_12_18h18z": "Monitor 27/12 18h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop) + 1 sobre Nubank Croma. Transferencia: nenhuma vigente confirmada (Nubank Ultravioleta 35% encerrou 23/12; Nubank Croma 35% 'ate 27' e materia de ~62 dias atras, provavel fim 27/10; Livelo 25-27% e Esfera 25% edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Milhas em dobro 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_28_12_00h18z": "Monitor 28/12 00h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop) + 1 sobre Premmia. Transferencia: nenhuma vigente >=60% (Nubank Ultravioleta 35% encerrado; Livelo 25-27% e Esfera 25% edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11; Premmia 60% expirou 27/11 e 50% em 15/12). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Milhas em dobro 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
-  "nota_monitor_28_12_06h18z": "Monitor 28/12 06h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop) + 1 sobre Premmia. Transferencia: nenhuma vigente >=60% (Nubank Ultravioleta 35% encerrou 23/12; Livelo 25-27% e Esfera 25% edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11; Premmia 60% expirou 27/11 e 50% em 15/12). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Milhas em dobro 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push."
+  "nota_monitor_28_12_06h18z": "Monitor 28/12 06h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop) + 1 sobre Premmia. Transferencia: nenhuma vigente >=60% (Nubank Ultravioleta 35% encerrou 23/12; Livelo 25-27% e Esfera 25% edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11; Premmia 60% expirou 27/11 e 50% em 15/12). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Milhas em dobro 21/12-20/01 so para cartao LATAM Pass Itau: nao se aplica. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
+  "nota_dashboard_28_12_12h08z": "Dashboard 28/12 12h08Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop) + 1 Livelo pontos+dinheiro + 1 aberta. Transferencia: nenhuma vigente confirmada (Nubank Ultravioleta 35% encerrou 23/12; Nubank Croma 35% com mes incerto, provavel encerrado; Livelo 27% e Esfera 25% edicoes anteriores; PicPay ate 06/12; Premmia 50% ate 15/12; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Milhas em dobro ate 20/01 so para cartao LATAM Pass Itau: nao se aplica. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push."
 }
