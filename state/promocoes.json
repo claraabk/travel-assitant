@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2026-12-30T18:18:00Z",
+  "ultima_checagem": "2026-12-31T00:18:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,7 +17,7 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta.",
-      "ultima_verificacao": "2026-12-30T18:18:00Z"
+      "ultima_verificacao": "2026-12-31T00:18:00Z"
     },
     {
       "id": "livelo-pontos-dinheiro-latam-pass-clube-livelo",
@@ -1259,5 +1259,6 @@
   "nota_monitor_30_12_06h18z": "Monitor 30/12 06h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente confirmada (Nubank Ultravioleta 35% encerrado em dezembro; Livelo 25/27% e Esfera 25% de edicoes anteriores), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, campanha de novembro). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_dashboard_30_12_12h08z": "Dashboard 30/12 12h08Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop) + 2 abertas (geral; Livelo 27%). Transferencia: nenhuma vigente encontrada (Nubank Ultravioleta 35% encerrado em dezembro; Livelo 27% encerrou 24/11; PicPay 25% encerrou 06/12; Premmia 50% encerrou 15/12; missao bancos 1.500 milhas encerrou 18/12; Inter Loop 25%, clientes Win, expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, campanha de novembro). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_30_12_12h18z": "Monitor 30/12 12h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente confirmada (Nubank Ultravioleta 35% encerrou 23/12; Nubank Croma 35% 'ate 27'; Livelo 25% 'apenas hoje (30)' e de edicao anterior, 27% encerrou 24/11; Esfera 30% de edicao anterior; Inter Loop 25%, clientes Win, expirou 20/11), todas <60%. Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, campanha de novembro). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
-  "nota_monitor_30_12_18h18z": "Monitor 30/12 18h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente encontrada (Nubank Ultravioleta 35% encerrou 23/12; PicPay 25% encerrou 06/12; Livelo 27% encerrou 24/11; Esfera 30% de janeiro; Premmia 60% expirou 27/11; Inter Loop 25%, clientes Win, expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, campanha de novembro). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push."
+  "nota_monitor_30_12_18h18z": "Monitor 30/12 18h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente encontrada (Nubank Ultravioleta 35% encerrou 23/12; PicPay 25% encerrou 06/12; Livelo 27% encerrou 24/11; Esfera 30% de janeiro; Premmia 60% expirou 27/11; Inter Loop 25%, clientes Win, expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, campanha de novembro). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
+  "nota_monitor_31_12_00h18z": "Monitor 31/12 00h18Z: 4 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop; ultimo dia 31/12). Transferencia: nenhuma vigente encontrada (Nubank Ultravioleta 35% encerrou 23/12; Nubank Croma 35% 'ate 27'; Livelo 25/27% e Esfera de edicoes anteriores; cartoes 25% de edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, campanha de novembro, encerrou 20/11). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push."
 }
