@@ -1,5 +1,5 @@
 {
-  "ultima_checagem": "2027-01-02T12:08:00Z",
+  "ultima_checagem": "2027-01-02T12:18:00Z",
   "ativas": [
     {
       "id": "modo-latam-pass-nubank",
@@ -17,7 +17,7 @@
       "acao_sugerida": "Avaliar separadamente (não é alerta diário) se compensa ativar dado o ritmo de gastos até jun/2027.",
       "ultima_reconfirmacao": "Dashboard 28/11 12h15: segue permanente.",
       "obs_03_10": "WebSearch 03/10: Nubank Ultravioleta 25% (15% extra + 10% Modo LATAM Pass) na 1a transferencia, ate 23h59 de 04/10/2026. Abaixo de 60%, sem alerta.",
-      "ultima_verificacao": "2027-01-02T12:08:00Z"
+      "ultima_verificacao": "2027-01-02T12:18:00Z"
     },
     {
       "id": "livelo-pontos-dinheiro-latam-pass-clube-livelo",
@@ -37,7 +37,7 @@
       "ja_notificada": false,
       "nota_alerta": "Nao e gatilho de push: nao e desconto na compra direta LATAM Pass nem bonus >=60% com prazo curto.",
       "identificada_em": "2026-12-26T12:08:00Z",
-      "ultima_verificacao": "2027-01-02T12:08:00Z",
+      "ultima_verificacao": "2027-01-02T12:18:00Z",
       "obs_27_12": "Busca 27/12: materias ainda no ar, mas sem confirmacao de que a condicao esteja vigente hoje. Mantida como \"preco a confirmar\".",
       "obs_28_12": "Busca 28/12: nenhuma materia de dezembro sobre Livelo pontos + dinheiro; preco e vigencia seguem sem confirmacao.",
       "obs_29_12": "Busca 29/12: nenhuma materia confirma vigencia nem preco atual do Livelo pontos + dinheiro; mantida como \"preco a confirmar\".",
@@ -1274,5 +1274,6 @@
   "nota_monitor_01_01_18h18z": "Monitor 01/01 18h18Z: 3 buscas em passageirodeprimeira (transferencia; compra direta; Inter Loop). Transferencia: nenhuma vigente encontrada (Livelo 25/27%, Esfera 25%, Nubank 25% e cartoes 20-30% de edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_02_01_00h18z": "Monitor 02/01 00h18Z: 4 buscas em passageirodeprimeira (transferencia; compra direta x2; Inter Loop). Transferencia: nenhuma vigente encontrada (Livelo 25-30%, Esfera 25%, cartoes 25-35% de edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11; 'ultimas horas' 65% e de 02/10/2026). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
   "nota_monitor_02_01_06h18z": "Monitor 02/01 06h18Z: 4 buscas em passageirodeprimeira (transferencia; compra direta x2; Inter Loop). Transferencia: nenhuma vigente encontrada (Livelo 25/27%, Esfera 25%, Nubank 25% e cartoes 20-40% de edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, de novembro; 'ultimas horas' 65% e de 02/10/2026). Cartao LATAM Pass Itau (milhas em dobro no exterior ate 20/01; pontuacao turbinada ate 31/01): nao se aplica, casal sem o cartao. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push.",
-  "nota_dashboard_02_01_12h08z": "Dashboard 02/01 12h08Z: 5 buscas (passageirodeprimeira: transferencia, compra direta, Inter Loop; web geral x2). Transferencia: nenhuma vigente encontrada (Livelo 25-30%, Esfera 25%, cartoes 20-40% de edicoes anteriores; Inter Loop 25% expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Cartao LATAM Pass Itau (dobro no exterior ate 20/01; pontuacao turbinada ate 31/01): nao se aplica, casal sem o cartao. Livelo pontos + dinheiro: vigencia nao reconfirmada. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push."
+  "nota_dashboard_02_01_12h08z": "Dashboard 02/01 12h08Z: 5 buscas (passageirodeprimeira: transferencia, compra direta, Inter Loop; web geral x2). Transferencia: nenhuma vigente encontrada (Livelo 25-30%, Esfera 25%, cartoes 20-40% de edicoes anteriores; Inter Loop 25% expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Cartao LATAM Pass Itau (dobro no exterior ate 20/01; pontuacao turbinada ate 31/01): nao se aplica, casal sem o cartao. Livelo pontos + dinheiro: vigencia nao reconfirmada. latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Sem push.",
+  "nota_monitor_02_01_12h18z": "Monitor 02/01 12h18Z: 4 buscas em passageirodeprimeira (transferencia; compra direta x2; Inter Loop). Transferencia: nenhuma vigente encontrada (Livelo 25/27%, Esfera 25%, cartoes 20-40% de edicoes anteriores; Inter Loop 25%, clientes Win, expirou 20/11). Compra direta: nenhum desconto vigente encontrado (ultimo, ate 66%, encerrou 20/11). Livelo pontos + dinheiro: vigencia nao reconfirmada (nao buscada especificamente). latampass.latam.com/pt_br/ofertas: ENOTFOUND (EGRESS_BLOCKED). Blog de terceiros, confianca media. Sem push."
 }
